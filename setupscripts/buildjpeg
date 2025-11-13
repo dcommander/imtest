@@ -1,0 +1,66 @@
+set -e
+set -u
+
+SCRIPTDIR=$(dirname "$(realpath "$0")")
+SRCDIR=$SCRIPTDIR/../src
+INSTALLDIR=$(realpath "$SCRIPTDIR/../build")
+
+if [ ! -d $SRCDIR ]; then
+	mkdir $SRCDIR
+fi
+
+CMAKE_BUILD_TYPE=Release
+
+if [ $# -gt 0 ]; then
+	if [ "$1" = "-g" ]; then
+		CMAKE_BUILD_TYPE=RelWithDebInfo
+		shift
+ fi
+fi
+
+for ljtversion in 3.1.x 3.0.x 2.1.x; do
+	BRANCH=$ljtversion
+	if [ "$ljtversion" = "3.1.x" ]; then
+		BRANCH=main
+	fi
+	if [ ! -d $SRCDIR/libjpeg-turbo-$ljtversion ]; then
+		git clone -b $BRANCH --depth 1 https://github.com/libjpeg-turbo/libjpeg-turbo.git $SRCDIR/libjpeg-turbo-$ljtversion
+	fi
+	cmake -G"Unix Makefiles" -DCMAKE_BUILD_TYPE=${CMAKE_BUILD_TYPE} \
+		-DCMAKE_INSTALL_PREFIX=$INSTALLDIR/libjpeg-turbo-$ljtversion \
+		-DCMAKE_INSTALL_DATAROOTDIR= -DCMAKE_INSTALL_DOCDIR=doc \
+		-DCMAKE_C_FLAGS="-Wall" -DCMAKE_POSITION_INDEPENDENT_CODE=1 \
+		-DREQUIRE_SIMD=1 -DENABLE_SHARED=0 -DWITH_TURBOJPEG=0 \
+		-S $SRCDIR/libjpeg-turbo-$ljtversion -B $SRCDIR/libjpeg-turbo-$ljtversion \
+		${1+"$@"}
+	cmake --build $SRCDIR/libjpeg-turbo-$ljtversion -j
+	cmake --install $SRCDIR/libjpeg-turbo-$ljtversion
+done
+
+if [ ! -d $SRCDIR/ijg-lossless ]; then
+	git clone -b jpeg-6bl --depth 1 https://github.com/libjpeg-turbo/ijg.git $SRCDIR/ijg-lossless
+fi
+pushd $SRCDIR/ijg-lossless >/dev/null 2>&1
+CFLAGS_DEBUG=
+if [ "$CMAKE_BUILD_TYPE" = "RelWithDebInfo" ]; then
+	CFLAGS_DEBUG=-g
+fi
+CFLAGS="-w -Wno-implicit-int $CFLAGS_DEBUG" ./configure --prefix=$INSTALLDIR/ijg-lossless
+mkdir -p $INSTALLDIR/ijg-lossless/bin $INSTALLDIR/ijg-lossless/man/man1
+make install
+mkdir -p $INSTALLDIR/ijg-lossless/include $INSTALLDIR/ijg-lossless/lib
+make install-lib
+mkdir -p $INSTALLDIR/ijg-lossless/lib/pkgconfig
+popd >/dev/null 2>&1
+cat >$INSTALLDIR/ijg-lossless/lib/pkgconfig/libjpeg.pc <<EOF
+prefix=$INSTALLDIR/ijg-lossless
+exec_prefix=$INSTALLDIR/ijg-lossless
+libdir=$INSTALLDIR/ijg-lossless/lib
+includedir=$INSTALLDIR/ijg-lossless/include
+
+Name: libjpeg
+Description: libjpeg v6b with Ken Murchison's lossless JPEG patch
+Version: 6.2
+Libs: -L\${libdir} -ljpeg
+Cflags: -I\${includedir}
+EOF

@@ -1,0 +1,33 @@
+set -e
+set -u
+
+usage()
+{
+	echo "USAGE: $0 <Version>"
+	echo
+	echo Version:
+	echo 3.1.x = Configure a build of ImageMagick with libjpeg-turbo 3.1.x
+	echo 3.0.x = Configure a build of ImageMagick with libjpeg-turbo 3.0.x
+	echo 2.1.x = Configure a build of ImageMagick with libjpeg-turbo 2.1.x
+	echo "ijg = Configure a build of ImageMagick with libjpeg v6b and Ken Murchison's"
+	echo "      lossless JPEG patch"
+	exit 1
+}
+
+if [ $# -lt 1 ]; then
+	usage
+fi
+
+if [ ! "$1" = "3.1.x" -a ! "$1" = "3.0.x" -a ! "$1" = "2.1.x" -a \
+	! "$1" = "ijg" ]; then
+	usage
+fi
+
+SCRIPTDIR=$(dirname "$(realpath "$0")")
+if [ "$1" = "ijg" ]; then
+	export PKG_CONFIG_PATH=$SCRIPTDIR/../build/ijg-lossless/lib/pkgconfig
+else
+	export PKG_CONFIG_PATH=$SCRIPTDIR/../build/libjpeg-turbo-$1/lib/pkgconfig
+fi
+
+../configure --prefix=$SCRIPTDIR/../build/ImageMagick-$1

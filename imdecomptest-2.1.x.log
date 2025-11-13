@@ -1,0 +1,2225 @@
+*** $JPEGDIR/bin/cjpeg -sa 1x1 -outf $OUTDIR/testorig-1x1.jpg $IMGDIR/testorig.ppm
+*** $JPEGDIR/bin/cjpeg -sa 2x1 -outf $OUTDIR/testorig-2x1.jpg $IMGDIR/testorig.ppm
+*** $JPEGDIR/bin/cjpeg -sa 1x2 -outf $OUTDIR/testorig-1x2.jpg $IMGDIR/testorig.ppm
+*** $JPEGDIR/bin/cjpeg -icc $IMGDIR/test1.icc -outf $OUTDIR/testorig-2x2.jpg $IMGDIR/testorig.ppm
+*** $JPEGDIR/bin/cjpeg -sa 4x1 -outf $OUTDIR/testorig-4x1.jpg $IMGDIR/testorig.ppm
+*** $JPEGDIR/bin/cjpeg -sa 1x4 -outf $OUTDIR/testorig-1x4.jpg $IMGDIR/testorig.ppm
+*** $JPEGDIR/bin/cjpeg -outf $OUTDIR/testorig-gray.jpg $IMGDIR/testorig.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+12227924c5543a7f956b40e68726057b  $OUTDIR/testorig-im.ppm
+12227924c5543a7f956b40e68726057b  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+8eb5541af7e59fbf23fb3f2630cedb5f  $OUTDIR/testorig-im.ppm
+8eb5541af7e59fbf23fb3f2630cedb5f  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=454x298 $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 16/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+0f3c6ed52dbc9f450bc08f45ac0c3d6c  $OUTDIR/testorig-im.ppm
+0f3c6ed52dbc9f450bc08f45ac0c3d6c  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=425x279 $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 15/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+cf7ab4ef1c2d28757d1ed8082c9afcf5  $OUTDIR/testorig-im.ppm
+cf7ab4ef1c2d28757d1ed8082c9afcf5  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=397x260 $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 14/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+f53f8a209b04b7056c815a86e63eeb83  $OUTDIR/testorig-im.ppm
+f53f8a209b04b7056c815a86e63eeb83  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=368x242 $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 13/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+77ca8594c52ede13b4ab70f16d6cb888  $OUTDIR/testorig-im.ppm
+77ca8594c52ede13b4ab70f16d6cb888  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=340x223 $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 12/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+d533fc3d815aabec008f6e211ac73b20  $OUTDIR/testorig-im.ppm
+d533fc3d815aabec008f6e211ac73b20  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=312x204 $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 11/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+a0dc108967ef33eea06e29521590e0eb  $OUTDIR/testorig-im.ppm
+a0dc108967ef33eea06e29521590e0eb  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=283x186 $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 10/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+962b34fded6bdd3d1947ff00663fc68e  $OUTDIR/testorig-im.ppm
+962b34fded6bdd3d1947ff00663fc68e  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=255x167 $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 9/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+cdfb3e52500a83ae0dade970d467a75a  $OUTDIR/testorig-im.ppm
+cdfb3e52500a83ae0dade970d467a75a  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=198x130 $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 7/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+9bbe1d3a2052679726beba61bea709de  $OUTDIR/testorig-im.ppm
+9bbe1d3a2052679726beba61bea709de  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=170x111 $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 6/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+1db226ae313d49b9345b4722f84fd957  $OUTDIR/testorig-im.ppm
+1db226ae313d49b9345b4722f84fd957  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=141x93 $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 5/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+f848461a810126517089fe0c06efec27  $OUTDIR/testorig-im.ppm
+f848461a810126517089fe0c06efec27  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=113x74 $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 4/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+5ead712524f5417f6e54f3ede507e492  $OUTDIR/testorig-im.ppm
+5ead712524f5417f6e54f3ede507e492  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=85x55 $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 3/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+bf79b968ca9f641796f61a1bb50b23b8  $OUTDIR/testorig-im.ppm
+bf79b968ca9f641796f61a1bb50b23b8  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=56x37 $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 2/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+e4908a883479507580ccc543093d8feb  $OUTDIR/testorig-im.ppm
+e4908a883479507580ccc543093d8feb  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=28x18 $OUTDIR/testorig-1x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 1/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x1.jpg
+e9a338e3b7d68be98d8c8d4fe5ed2427  $OUTDIR/testorig-im.ppm
+e9a338e3b7d68be98d8c8d4fe5ed2427  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+71d4a807cd6ce1182fd97e7f627f7ec7  $OUTDIR/testorig-im.ppm
+71d4a807cd6ce1182fd97e7f627f7ec7  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+4492097152f80812430e8a730979d60a  $OUTDIR/testorig-im.ppm
+4492097152f80812430e8a730979d60a  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+a9f459954f8af3f70e349e8d4d88f7a7  $OUTDIR/testorig-im.ppm
+a9f459954f8af3f70e349e8d4d88f7a7  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast -define jpeg:fancy-upsampling=off $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -nos -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+a15f20ecd83591941c4607e8ac69f45a  $OUTDIR/testorig-im.ppm
+a15f20ecd83591941c4607e8ac69f45a  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=454x298 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 16/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+7bf8ad2e6fbcd68f5994f5520f320b32  $OUTDIR/testorig-im.ppm
+7bf8ad2e6fbcd68f5994f5520f320b32  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=454x298 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 16/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+4c35a6cd18067fa4e592f8cd36d2633b  $OUTDIR/testorig-im.ppm
+4c35a6cd18067fa4e592f8cd36d2633b  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=425x279 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 15/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+bec5011eb573b20dddf59b30d8bb9955  $OUTDIR/testorig-im.ppm
+bec5011eb573b20dddf59b30d8bb9955  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=425x279 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 15/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+fc852c17419c4c131cfe7282621bc941  $OUTDIR/testorig-im.ppm
+fc852c17419c4c131cfe7282621bc941  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=397x260 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 14/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+84b1bdfb9f42282f1b52b7fc682c6729  $OUTDIR/testorig-im.ppm
+84b1bdfb9f42282f1b52b7fc682c6729  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=397x260 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 14/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+ab7b1eb67c743d5a7bdd7de91c6f8aad  $OUTDIR/testorig-im.ppm
+ab7b1eb67c743d5a7bdd7de91c6f8aad  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=368x242 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 13/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+75e7cede9ecc0edc9586c00263e379f1  $OUTDIR/testorig-im.ppm
+75e7cede9ecc0edc9586c00263e379f1  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=368x242 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 13/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+658d7601aa7c625a2fb6a3c0f7838d53  $OUTDIR/testorig-im.ppm
+658d7601aa7c625a2fb6a3c0f7838d53  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=340x223 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 12/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+68e8f0c0af29f6718fdfc16836801a78  $OUTDIR/testorig-im.ppm
+68e8f0c0af29f6718fdfc16836801a78  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=340x223 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 12/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+27381da1e120fc28b9b833e77060ccdb  $OUTDIR/testorig-im.ppm
+27381da1e120fc28b9b833e77060ccdb  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=312x204 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 11/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+97b1bedf3f7f3f886411a8875c560f42  $OUTDIR/testorig-im.ppm
+97b1bedf3f7f3f886411a8875c560f42  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=312x204 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 11/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+9e590105dbe3ca27fefc3da3f86ed916  $OUTDIR/testorig-im.ppm
+9e590105dbe3ca27fefc3da3f86ed916  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=283x186 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 10/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+f7af6a415dc896ebb28552e21703de64  $OUTDIR/testorig-im.ppm
+f7af6a415dc896ebb28552e21703de64  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=283x186 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 10/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+4577c76a21ec792f19765bf8c9e39888  $OUTDIR/testorig-im.ppm
+4577c76a21ec792f19765bf8c9e39888  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=255x167 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 9/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+5bcf2489dcf99fb3749cdd6cbb6f8947  $OUTDIR/testorig-im.ppm
+5bcf2489dcf99fb3749cdd6cbb6f8947  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=255x167 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 9/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+5f0487142a13d5955b7871129bcd45d5  $OUTDIR/testorig-im.ppm
+5f0487142a13d5955b7871129bcd45d5  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=198x130 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 7/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+830b67b7d5649ec838b7f2a761a63d67  $OUTDIR/testorig-im.ppm
+830b67b7d5649ec838b7f2a761a63d67  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=198x130 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 7/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+099ea771b26df6284495f35c08c4fe8a  $OUTDIR/testorig-im.ppm
+099ea771b26df6284495f35c08c4fe8a  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=170x111 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 6/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+c5f22e03e439c88987c3fc8bd0fad8c8  $OUTDIR/testorig-im.ppm
+c5f22e03e439c88987c3fc8bd0fad8c8  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=170x111 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 6/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+9d6957d59a8ea90e12c7516244e17fb8  $OUTDIR/testorig-im.ppm
+9d6957d59a8ea90e12c7516244e17fb8  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=141x93 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 5/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+389f063fd44527ec495c685b03d18224  $OUTDIR/testorig-im.ppm
+389f063fd44527ec495c685b03d18224  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=141x93 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 5/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+5a7e99301c2ddec99147101da63a2e39  $OUTDIR/testorig-im.ppm
+5a7e99301c2ddec99147101da63a2e39  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=113x74 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 4/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+2fb1ff27a70fbb787f49c07def0e205f  $OUTDIR/testorig-im.ppm
+2fb1ff27a70fbb787f49c07def0e205f  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=113x74 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 4/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+9030bb56da4bc771caeac5b72706899e  $OUTDIR/testorig-im.ppm
+9030bb56da4bc771caeac5b72706899e  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=85x55 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 3/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+254a51efc3c3c789b4cfe21dc4e87083  $OUTDIR/testorig-im.ppm
+254a51efc3c3c789b4cfe21dc4e87083  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=85x55 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 3/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+a2e73b7c5d23638b8b0b7fd324feefaf  $OUTDIR/testorig-im.ppm
+a2e73b7c5d23638b8b0b7fd324feefaf  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=56x37 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 2/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+ee144a12f8c0f6318bfee73cc3c2fee6  $OUTDIR/testorig-im.ppm
+ee144a12f8c0f6318bfee73cc3c2fee6  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=56x37 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 2/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+6456619272559cc761d1f622deaa5cbb  $OUTDIR/testorig-im.ppm
+6456619272559cc761d1f622deaa5cbb  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=28x18 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 1/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+8d078176a171c1b762d679de2ecfecbe  $OUTDIR/testorig-im.ppm
+8d078176a171c1b762d679de2ecfecbe  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=28x18 $OUTDIR/testorig-2x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 1/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x1.jpg
+8d078176a171c1b762d679de2ecfecbe  $OUTDIR/testorig-im.ppm
+8d078176a171c1b762d679de2ecfecbe  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+11e7eab7ef7ef3276934bb7e7b6bb377  $OUTDIR/testorig-im.ppm
+11e7eab7ef7ef3276934bb7e7b6bb377  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+6494f0fdd6f566fe87940a500ad930d6  $OUTDIR/testorig-im.ppm
+6494f0fdd6f566fe87940a500ad930d6  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+9af4691009972603992bd5bd00ae4ffc  $OUTDIR/testorig-im.ppm
+9af4691009972603992bd5bd00ae4ffc  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast -define jpeg:fancy-upsampling=off $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -nos -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+2f55e880099d3b18776bcdcef6de6625  $OUTDIR/testorig-im.ppm
+2f55e880099d3b18776bcdcef6de6625  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=454x298 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 16/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+ec6b549071315e6cd21becf479a8b225  $OUTDIR/testorig-im.ppm
+ec6b549071315e6cd21becf479a8b225  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=454x298 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 16/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+a848e42480041a682c04cc499966d482  $OUTDIR/testorig-im.ppm
+a848e42480041a682c04cc499966d482  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=425x279 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 15/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+84c09cf4c1132491b237d9ade318fff1  $OUTDIR/testorig-im.ppm
+84c09cf4c1132491b237d9ade318fff1  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=425x279 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 15/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+0010ce03dbe5cc6a71ee165e10dcd200  $OUTDIR/testorig-im.ppm
+0010ce03dbe5cc6a71ee165e10dcd200  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=397x260 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 14/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+4ab8222c03148f0069c795caf26cb027  $OUTDIR/testorig-im.ppm
+4ab8222c03148f0069c795caf26cb027  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=397x260 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 14/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+80a974bffca1a8f7b79f8573a7945e9f  $OUTDIR/testorig-im.ppm
+80a974bffca1a8f7b79f8573a7945e9f  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=368x242 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 13/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+97cd5dca6e243d2913d7ce6244687eac  $OUTDIR/testorig-im.ppm
+97cd5dca6e243d2913d7ce6244687eac  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=368x242 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 13/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+db8a5c504585a711af8ab31d17944fa0  $OUTDIR/testorig-im.ppm
+db8a5c504585a711af8ab31d17944fa0  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=340x223 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 12/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+83e7a70ae7395f87988b2c7cd6519fd4  $OUTDIR/testorig-im.ppm
+83e7a70ae7395f87988b2c7cd6519fd4  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=340x223 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 12/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+0b3de7c711eb7f165bc1ea7790f0be3c  $OUTDIR/testorig-im.ppm
+0b3de7c711eb7f165bc1ea7790f0be3c  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=312x204 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 11/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+1a1a696791b74e59e820929d5d58291b  $OUTDIR/testorig-im.ppm
+1a1a696791b74e59e820929d5d58291b  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=312x204 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 11/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+2bfd5123a67fad7b76c1fdfe0d71b011  $OUTDIR/testorig-im.ppm
+2bfd5123a67fad7b76c1fdfe0d71b011  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=283x186 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 10/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+d21a0dd922c1f6f357e2e82a946ac63e  $OUTDIR/testorig-im.ppm
+d21a0dd922c1f6f357e2e82a946ac63e  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=283x186 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 10/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+27ddb9084a1f17571f6a8e0285ec20a1  $OUTDIR/testorig-im.ppm
+27ddb9084a1f17571f6a8e0285ec20a1  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=255x167 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 9/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+005322140e52441a657f1d4a12d383c0  $OUTDIR/testorig-im.ppm
+005322140e52441a657f1d4a12d383c0  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=255x167 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 9/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+a5ebc9040ec64e557394e166f693093d  $OUTDIR/testorig-im.ppm
+a5ebc9040ec64e557394e166f693093d  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=198x130 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 7/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+0723bd2dfc1e63383d7b3b8ef3af6511  $OUTDIR/testorig-im.ppm
+0723bd2dfc1e63383d7b3b8ef3af6511  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=198x130 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 7/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+6422646d5c8f8bdec2e2863bdd1e2554  $OUTDIR/testorig-im.ppm
+6422646d5c8f8bdec2e2863bdd1e2554  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=170x111 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 6/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+0eb629077181a0f8cf004caa314e3ef5  $OUTDIR/testorig-im.ppm
+0eb629077181a0f8cf004caa314e3ef5  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=170x111 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 6/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+a9ecd617e9746b22757872d9e2e85b28  $OUTDIR/testorig-im.ppm
+a9ecd617e9746b22757872d9e2e85b28  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=141x93 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 5/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+0160a7ce81919d661cc24df769ba57d1  $OUTDIR/testorig-im.ppm
+0160a7ce81919d661cc24df769ba57d1  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=141x93 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 5/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+a556cff1695e64e22e4a0af1feb4b7c5  $OUTDIR/testorig-im.ppm
+a556cff1695e64e22e4a0af1feb4b7c5  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=113x74 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 4/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+845de698b2cf561627229b33e80ef944  $OUTDIR/testorig-im.ppm
+845de698b2cf561627229b33e80ef944  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast -define jpeg:size=113x74 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -s 4/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+845de698b2cf561627229b33e80ef944  $OUTDIR/testorig-im.ppm
+845de698b2cf561627229b33e80ef944  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=113x74 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 4/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+1b193d92bc9136d8e07d444aa365f36b  $OUTDIR/testorig-im.ppm
+1b193d92bc9136d8e07d444aa365f36b  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast -define jpeg:fancy-upsampling=off -define jpeg:size=113x74 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -nos -s 4/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+1b193d92bc9136d8e07d444aa365f36b  $OUTDIR/testorig-im.ppm
+1b193d92bc9136d8e07d444aa365f36b  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=85x55 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 3/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+18ba74684c57a9c90e508550f47146af  $OUTDIR/testorig-im.ppm
+18ba74684c57a9c90e508550f47146af  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=85x55 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 3/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+7b85ce3f01a7b14c898a1fc1a21a23cf  $OUTDIR/testorig-im.ppm
+7b85ce3f01a7b14c898a1fc1a21a23cf  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=56x37 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 2/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+c0b6afb931dca2dad342766850c6dc12  $OUTDIR/testorig-im.ppm
+c0b6afb931dca2dad342766850c6dc12  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=56x37 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 2/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+e1282a39ee6acd7c16b6afedf934141d  $OUTDIR/testorig-im.ppm
+e1282a39ee6acd7c16b6afedf934141d  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=28x18 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 1/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+a34efcf426b0bc651243e8cf67c5598d  $OUTDIR/testorig-im.ppm
+a34efcf426b0bc651243e8cf67c5598d  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=28x18 $OUTDIR/testorig-1x2.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 1/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x2.jpg
+a34efcf426b0bc651243e8cf67c5598d  $OUTDIR/testorig-im.ppm
+a34efcf426b0bc651243e8cf67c5598d  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+4aaa551ce59d429ac673f730a56cd73d  $OUTDIR/testorig-im.ppm
+4aaa551ce59d429ac673f730a56cd73d  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -dc fa -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+01f4ab7d192c345bed984a18f6478866  $OUTDIR/testorig-im.ppm
+01f4ab7d192c345bed984a18f6478866  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+5cc5cfc2d7cc06e1e7b050daafe1e16a  $OUTDIR/testorig-im.ppm
+5cc5cfc2d7cc06e1e7b050daafe1e16a  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast -define jpeg:fancy-upsampling=off $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -dc fa -nos -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+72b59a99bcf1de24c5b27d151bde2437  $OUTDIR/testorig-im.ppm
+72b59a99bcf1de24c5b27d151bde2437  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=454x298 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -s 16/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+d5fc27553b8e0c95666a0ed914748a60  $OUTDIR/testorig-im.ppm
+d5fc27553b8e0c95666a0ed914748a60  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=454x298 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 16/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+82ef686da20d4a27af81852fe4785c3c  $OUTDIR/testorig-im.ppm
+82ef686da20d4a27af81852fe4785c3c  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=425x279 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -s 15/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+37b15bf9ef9a2d1ed77da2d078062970  $OUTDIR/testorig-im.ppm
+37b15bf9ef9a2d1ed77da2d078062970  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=425x279 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 15/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+7370ebb5385ddd69d040dfdd0c62027c  $OUTDIR/testorig-im.ppm
+7370ebb5385ddd69d040dfdd0c62027c  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=397x260 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -s 14/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+132591c04be9fff0ae42b56a93aa6426  $OUTDIR/testorig-im.ppm
+132591c04be9fff0ae42b56a93aa6426  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=397x260 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 14/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+33c07c885783292daca1d1c709c00559  $OUTDIR/testorig-im.ppm
+33c07c885783292daca1d1c709c00559  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=368x242 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -s 13/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+fdd929a44883e6e890bd70c2f9eaaf01  $OUTDIR/testorig-im.ppm
+fdd929a44883e6e890bd70c2f9eaaf01  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=368x242 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 13/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+48994795ba9c192e2a126274c0d25e09  $OUTDIR/testorig-im.ppm
+48994795ba9c192e2a126274c0d25e09  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=340x223 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -s 12/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+bcbcb4e256378291637fda57546815fe  $OUTDIR/testorig-im.ppm
+bcbcb4e256378291637fda57546815fe  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=340x223 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 12/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+f7c3f6671e0870425f06bac703f03deb  $OUTDIR/testorig-im.ppm
+f7c3f6671e0870425f06bac703f03deb  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=312x204 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -s 11/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+4d49a10593618569d807dedcfbdf00dc  $OUTDIR/testorig-im.ppm
+4d49a10593618569d807dedcfbdf00dc  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=312x204 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 11/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+8b8bb384673781bfd003eab3e3c530a7  $OUTDIR/testorig-im.ppm
+8b8bb384673781bfd003eab3e3c530a7  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=283x186 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -s 10/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+19378f6f558c3bd12f04c92b3e0d3184  $OUTDIR/testorig-im.ppm
+19378f6f558c3bd12f04c92b3e0d3184  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=283x186 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 10/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+edb7adaef5f98151eae56b57441b7395  $OUTDIR/testorig-im.ppm
+edb7adaef5f98151eae56b57441b7395  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=255x167 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -s 9/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+45715d886ac704d961180cba280d545b  $OUTDIR/testorig-im.ppm
+45715d886ac704d961180cba280d545b  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=255x167 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 9/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+30e248c4c4fa0a7fbe5c4889e23e071a  $OUTDIR/testorig-im.ppm
+30e248c4c4fa0a7fbe5c4889e23e071a  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=198x130 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -s 7/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+3ecef69a857fa6d0c20ca9f37b704d47  $OUTDIR/testorig-im.ppm
+3ecef69a857fa6d0c20ca9f37b704d47  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=198x130 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 7/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+3ecef69a857fa6d0c20ca9f37b704d47  $OUTDIR/testorig-im.ppm
+3ecef69a857fa6d0c20ca9f37b704d47  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=170x111 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -s 6/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+fd97720f6d9c955dc5db854a4c242827  $OUTDIR/testorig-im.ppm
+fd97720f6d9c955dc5db854a4c242827  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=170x111 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 6/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+fd97720f6d9c955dc5db854a4c242827  $OUTDIR/testorig-im.ppm
+fd97720f6d9c955dc5db854a4c242827  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=141x93 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -s 5/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+073ebac83b378f81b315c3e628de1079  $OUTDIR/testorig-im.ppm
+073ebac83b378f81b315c3e628de1079  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=141x93 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 5/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+073ebac83b378f81b315c3e628de1079  $OUTDIR/testorig-im.ppm
+073ebac83b378f81b315c3e628de1079  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=113x74 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -s 4/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+6c87928d851ff12198a4bdaa73b7bc80  $OUTDIR/testorig-im.ppm
+6c87928d851ff12198a4bdaa73b7bc80  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast -define jpeg:size=113x74 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -dc fa -s 4/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+d47434ff6ccb013a3d337b58aff659be  $OUTDIR/testorig-im.ppm
+d47434ff6ccb013a3d337b58aff659be  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=113x74 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 4/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+6c87928d851ff12198a4bdaa73b7bc80  $OUTDIR/testorig-im.ppm
+6c87928d851ff12198a4bdaa73b7bc80  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast -define jpeg:fancy-upsampling=off -define jpeg:size=113x74 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -dc fa -nos -s 4/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+d47434ff6ccb013a3d337b58aff659be  $OUTDIR/testorig-im.ppm
+d47434ff6ccb013a3d337b58aff659be  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=85x55 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -s 3/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+a68e8268f65d022263d41fceff83dec7  $OUTDIR/testorig-im.ppm
+a68e8268f65d022263d41fceff83dec7  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=85x55 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 3/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+a68e8268f65d022263d41fceff83dec7  $OUTDIR/testorig-im.ppm
+a68e8268f65d022263d41fceff83dec7  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=56x37 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -s 2/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+cea29250e88234c100b5426f52d33bb3  $OUTDIR/testorig-im.ppm
+cea29250e88234c100b5426f52d33bb3  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=56x37 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 2/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+cea29250e88234c100b5426f52d33bb3  $OUTDIR/testorig-im.ppm
+cea29250e88234c100b5426f52d33bb3  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=28x18 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -s 1/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+823f7d8314373ad4bc509befeea1b829  $OUTDIR/testorig-im.ppm
+823f7d8314373ad4bc509befeea1b829  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=28x18 $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/testorig-2x2.jpg $OUTDIR/testorig-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 1/8 -icc $OUTDIR/testorig-djpeg.icc -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/testorig-djpeg.icc
+823f7d8314373ad4bc509befeea1b829  $OUTDIR/testorig-im.ppm
+823f7d8314373ad4bc509befeea1b829  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+ec59ebfed2609cca1058f61f842000ee  $OUTDIR/testorig-im.ppm
+ec59ebfed2609cca1058f61f842000ee  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+aef868295b8b60f9857a606ea2eb1507  $OUTDIR/testorig-im.ppm
+aef868295b8b60f9857a606ea2eb1507  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=454x298 $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 16/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+6b672addf2da8e5ca3dfa923e37d47dd  $OUTDIR/testorig-im.ppm
+6b672addf2da8e5ca3dfa923e37d47dd  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=425x279 $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 15/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+f330e3ba26a4d9a91b18f6c9d50825d4  $OUTDIR/testorig-im.ppm
+f330e3ba26a4d9a91b18f6c9d50825d4  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=397x260 $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 14/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+46a645c3a068aee3fb776b149a72d659  $OUTDIR/testorig-im.ppm
+46a645c3a068aee3fb776b149a72d659  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=368x242 $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 13/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+71aad3c2d34808a3b2c7c6ea4a80f3a9  $OUTDIR/testorig-im.ppm
+71aad3c2d34808a3b2c7c6ea4a80f3a9  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=340x223 $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 12/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+093ff2be614f9ac153bbd3213b765eb8  $OUTDIR/testorig-im.ppm
+093ff2be614f9ac153bbd3213b765eb8  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=312x204 $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 11/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+6526740bead44fbf63dd07dbedfce6d5  $OUTDIR/testorig-im.ppm
+6526740bead44fbf63dd07dbedfce6d5  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=283x186 $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 10/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+a53d56bbcfaced2d37323f68abcb176a  $OUTDIR/testorig-im.ppm
+a53d56bbcfaced2d37323f68abcb176a  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=255x167 $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 9/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+b0baa6f6e5c54737b4b5b177705e5229  $OUTDIR/testorig-im.ppm
+b0baa6f6e5c54737b4b5b177705e5229  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=198x130 $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 7/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+ba852120f94e5b2c56131600ea785438  $OUTDIR/testorig-im.ppm
+ba852120f94e5b2c56131600ea785438  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=170x111 $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 6/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+fcbc23d9e40643c8b4414297a5fcc93b  $OUTDIR/testorig-im.ppm
+fcbc23d9e40643c8b4414297a5fcc93b  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=141x93 $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 5/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+4c4623ce32827cce79de0fce0d792782  $OUTDIR/testorig-im.ppm
+4c4623ce32827cce79de0fce0d792782  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=113x74 $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 4/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+5536882b3aea34c286af0307db0fa337  $OUTDIR/testorig-im.ppm
+5536882b3aea34c286af0307db0fa337  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=85x55 $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 3/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+b8d5ab0bc378e2307b3e6a9f37f5c24e  $OUTDIR/testorig-im.ppm
+b8d5ab0bc378e2307b3e6a9f37f5c24e  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=56x37 $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 2/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+34d6bbe2dd6bd02d9e6cc513e92193e8  $OUTDIR/testorig-im.ppm
+34d6bbe2dd6bd02d9e6cc513e92193e8  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=28x18 $OUTDIR/testorig-4x1.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 1/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-4x1.jpg
+6507077fee5e0f6421a6478b2859e8e3  $OUTDIR/testorig-im.ppm
+6507077fee5e0f6421a6478b2859e8e3  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+a0aff969eff31ec7bd721309edc292da  $OUTDIR/testorig-im.ppm
+a0aff969eff31ec7bd721309edc292da  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+80b372ef9df5419ef2d072229717f360  $OUTDIR/testorig-im.ppm
+80b372ef9df5419ef2d072229717f360  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=454x298 $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 16/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+edca6b4f5955adff90bd419c23a2b6b0  $OUTDIR/testorig-im.ppm
+edca6b4f5955adff90bd419c23a2b6b0  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=425x279 $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 15/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+a366bc46731a525366058564b8b0070a  $OUTDIR/testorig-im.ppm
+a366bc46731a525366058564b8b0070a  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=397x260 $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 14/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+c4f27bc08a09ab0181ffacaa7dc67d25  $OUTDIR/testorig-im.ppm
+c4f27bc08a09ab0181ffacaa7dc67d25  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=368x242 $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 13/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+cd68a726f37bea6aeba453c42b32d64e  $OUTDIR/testorig-im.ppm
+cd68a726f37bea6aeba453c42b32d64e  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=340x223 $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 12/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+52f1786926628a80f3234c612dbea3e3  $OUTDIR/testorig-im.ppm
+52f1786926628a80f3234c612dbea3e3  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=312x204 $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 11/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+e973e1edfa9d1ac99423d2bc5a8c4985  $OUTDIR/testorig-im.ppm
+e973e1edfa9d1ac99423d2bc5a8c4985  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=283x186 $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 10/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+05b3d721548c0a2d37a99eb95b760dc3  $OUTDIR/testorig-im.ppm
+05b3d721548c0a2d37a99eb95b760dc3  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=255x167 $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 9/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+3ec090ad77714b77dcc092e5e4d5a7e3  $OUTDIR/testorig-im.ppm
+3ec090ad77714b77dcc092e5e4d5a7e3  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=198x130 $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 7/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+f43a5a982d907065eb10127646e6c50c  $OUTDIR/testorig-im.ppm
+f43a5a982d907065eb10127646e6c50c  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=170x111 $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 6/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+3887a6acfa4f8bc5352ef378584988b6  $OUTDIR/testorig-im.ppm
+3887a6acfa4f8bc5352ef378584988b6  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=141x93 $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 5/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+98133284e220b01a7abd8ce70ff874c7  $OUTDIR/testorig-im.ppm
+98133284e220b01a7abd8ce70ff874c7  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=113x74 $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 4/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+72fbc2d039bfe9f14dbf793812877a65  $OUTDIR/testorig-im.ppm
+72fbc2d039bfe9f14dbf793812877a65  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=85x55 $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 3/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+054d049e85d4df65bc6110cd4484b11f  $OUTDIR/testorig-im.ppm
+054d049e85d4df65bc6110cd4484b11f  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=56x37 $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 2/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+ad3116b35bea43f6ffd2fb75b5d3456d  $OUTDIR/testorig-im.ppm
+ad3116b35bea43f6ffd2fb75b5d3456d  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=28x18 $OUTDIR/testorig-1x4.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -s 1/8 -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-1x4.jpg
+db02d2c86c14f4ab38119281fd5a6e6d  $OUTDIR/testorig-im.ppm
+db02d2c86c14f4ab38119281fd5a6e6d  $OUTDIR/testorig-djpeg.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+485c5601287afe2079466c4dda6afe1e  $OUTDIR/testorig-im.pgm
+485c5601287afe2079466c4dda6afe1e  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -dc fa -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+781a68f11ca2537936bb1f9a9f93c0f2  $OUTDIR/testorig-im.pgm
+781a68f11ca2537936bb1f9a9f93c0f2  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=454x298 $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -s 16/8 -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+12891a22aa0e0a8eed03a390e9cc8911  $OUTDIR/testorig-im.pgm
+12891a22aa0e0a8eed03a390e9cc8911  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=425x279 $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -s 15/8 -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+9f4570641ae4fb6ea5133d73ffc3f6f5  $OUTDIR/testorig-im.pgm
+9f4570641ae4fb6ea5133d73ffc3f6f5  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=397x260 $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -s 14/8 -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+7ba4f749a42ec4214e95e7294ed76048  $OUTDIR/testorig-im.pgm
+7ba4f749a42ec4214e95e7294ed76048  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=368x242 $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -s 13/8 -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+c938bd346a25b624cb230619c62cd8a6  $OUTDIR/testorig-im.pgm
+c938bd346a25b624cb230619c62cd8a6  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=340x223 $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -s 12/8 -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+bbd1e7c60591b28dc9df886d2c4ca857  $OUTDIR/testorig-im.pgm
+bbd1e7c60591b28dc9df886d2c4ca857  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=312x204 $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -s 11/8 -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+a1a50297718b8a9b2e5372406bcc9e61  $OUTDIR/testorig-im.pgm
+a1a50297718b8a9b2e5372406bcc9e61  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=283x186 $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -s 10/8 -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+8250eead561bbb2a36049dfcaacfbaaf  $OUTDIR/testorig-im.pgm
+8250eead561bbb2a36049dfcaacfbaaf  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=255x167 $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -s 9/8 -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+c43599daa13c41c4835c29b9d06e0eb6  $OUTDIR/testorig-im.pgm
+c43599daa13c41c4835c29b9d06e0eb6  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=198x130 $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -s 7/8 -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+d4c63c8a60319cc75c27af49be5d4413  $OUTDIR/testorig-im.pgm
+d4c63c8a60319cc75c27af49be5d4413  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=170x111 $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -s 6/8 -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+6f23b7508d937f8b09ad28cd1972abcb  $OUTDIR/testorig-im.pgm
+6f23b7508d937f8b09ad28cd1972abcb  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=141x93 $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -s 5/8 -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+88b7b43b1417227383839430de68f7fc  $OUTDIR/testorig-im.pgm
+88b7b43b1417227383839430de68f7fc  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=113x74 $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -s 4/8 -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+2d4887d555a0b190f5bba8342b715aa8  $OUTDIR/testorig-im.pgm
+2d4887d555a0b190f5bba8342b715aa8  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=85x55 $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -s 3/8 -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+05363555c629c48f4584336cfe36a757  $OUTDIR/testorig-im.pgm
+05363555c629c48f4584336cfe36a757  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=56x37 $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -s 2/8 -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+1d36c9021e4eacff4a062a5692de4c52  $OUTDIR/testorig-im.pgm
+1d36c9021e4eacff4a062a5692de4c52  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=28x18 $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -s 1/8 -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+b4593a5baf190b0685de66fc9979bbe7  $OUTDIR/testorig-im.pgm
+b4593a5baf190b0685de66fc9979bbe7  $OUTDIR/testorig-djpeg.pgm
+
+*** $JPEGDIR/bin/cjpeg -sa 1x1 -outf $OUTDIR/monkey16-1x1.jpg $IMGDIR/monkey16.ppm
+*** $JPEGDIR/bin/cjpeg -sa 2x1 -outf $OUTDIR/monkey16-2x1.jpg $IMGDIR/monkey16.ppm
+*** $JPEGDIR/bin/cjpeg -sa 1x2 -outf $OUTDIR/monkey16-1x2.jpg $IMGDIR/monkey16.ppm
+*** $JPEGDIR/bin/cjpeg -icc $IMGDIR/test1.icc -outf $OUTDIR/monkey16-2x2.jpg $IMGDIR/monkey16.ppm
+*** $JPEGDIR/bin/cjpeg -sa 4x1 -outf $OUTDIR/monkey16-4x1.jpg $IMGDIR/monkey16.ppm
+*** $JPEGDIR/bin/cjpeg -sa 1x4 -outf $OUTDIR/monkey16-1x4.jpg $IMGDIR/monkey16.ppm
+*** $JPEGDIR/bin/cjpeg -outf $OUTDIR/monkey16-gray.jpg $IMGDIR/monkey16.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+8163a248d357143502770c3bac4df778  $OUTDIR/monkey16-im.ppm
+8163a248d357143502770c3bac4df778  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+32ef3b061621780f95e3c7f89b4ad9ad  $OUTDIR/monkey16-im.ppm
+32ef3b061621780f95e3c7f89b4ad9ad  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=298x454 $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 16/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+c46538acc27379472b3414810d38b5f9  $OUTDIR/monkey16-im.ppm
+c46538acc27379472b3414810d38b5f9  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=279x425 $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 15/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+3a2547f3e0c75620aba6ffd8f406b59d  $OUTDIR/monkey16-im.ppm
+3a2547f3e0c75620aba6ffd8f406b59d  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=260x397 $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 14/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+357b18e7bc4c1669fb62a77a9aa2d146  $OUTDIR/monkey16-im.ppm
+357b18e7bc4c1669fb62a77a9aa2d146  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=242x368 $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 13/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+46a28f1d0446acfb17383baa188d7b8b  $OUTDIR/monkey16-im.ppm
+46a28f1d0446acfb17383baa188d7b8b  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=223x340 $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 12/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+05d405d0c9effc0a571d1a497a74b2ef  $OUTDIR/monkey16-im.ppm
+05d405d0c9effc0a571d1a497a74b2ef  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=204x312 $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 11/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+b79b2d26f6e281db0c26f1fca59391e2  $OUTDIR/monkey16-im.ppm
+b79b2d26f6e281db0c26f1fca59391e2  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=186x283 $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 10/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+29a1b34b52b929a4bfb7d645c0baeadf  $OUTDIR/monkey16-im.ppm
+29a1b34b52b929a4bfb7d645c0baeadf  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=167x255 $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 9/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+6890760403d661cbf1b4e53bc80dafa0  $OUTDIR/monkey16-im.ppm
+6890760403d661cbf1b4e53bc80dafa0  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=130x198 $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 7/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+e5030111f955dbdd8219104cbc62dbf6  $OUTDIR/monkey16-im.ppm
+e5030111f955dbdd8219104cbc62dbf6  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=111x170 $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 6/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+c40e76d6519562fe0fe218b7a0145639  $OUTDIR/monkey16-im.ppm
+c40e76d6519562fe0fe218b7a0145639  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=93x141 $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 5/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+7d6cb0b987b5ccfdb84f1efbbd010e6d  $OUTDIR/monkey16-im.ppm
+7d6cb0b987b5ccfdb84f1efbbd010e6d  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=74x113 $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 4/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+cbdea9c7e624adb92358fa06ed6c9cb0  $OUTDIR/monkey16-im.ppm
+cbdea9c7e624adb92358fa06ed6c9cb0  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=55x85 $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 3/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+5b8cd7a80730b418d1b8916db1d9f9c9  $OUTDIR/monkey16-im.ppm
+5b8cd7a80730b418d1b8916db1d9f9c9  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=37x56 $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 2/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+8d0311abbf7fd5ba4c908611d9f700de  $OUTDIR/monkey16-im.ppm
+8d0311abbf7fd5ba4c908611d9f700de  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=18x28 $OUTDIR/monkey16-1x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 1/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x1.jpg
+3bcdb349d5fb6fb1445b7095273bd098  $OUTDIR/monkey16-im.ppm
+3bcdb349d5fb6fb1445b7095273bd098  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+008739dfdff0107255d8d51c59d5e5fa  $OUTDIR/monkey16-im.ppm
+008739dfdff0107255d8d51c59d5e5fa  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+cfd6d0eb559823249444a938cbfc0c0f  $OUTDIR/monkey16-im.ppm
+cfd6d0eb559823249444a938cbfc0c0f  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+fac9c6c3f6c7e49f13264272b350c345  $OUTDIR/monkey16-im.ppm
+fac9c6c3f6c7e49f13264272b350c345  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast -define jpeg:fancy-upsampling=off $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -nos -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+43ed5f757ee53ee92b7e64f9fe51a57d  $OUTDIR/monkey16-im.ppm
+43ed5f757ee53ee92b7e64f9fe51a57d  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=298x454 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 16/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+1dba865f39da66c1c50e705524fe673c  $OUTDIR/monkey16-im.ppm
+1dba865f39da66c1c50e705524fe673c  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=298x454 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 16/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+6e8dd1a2e5d76a709fb6915fc9fe71c3  $OUTDIR/monkey16-im.ppm
+6e8dd1a2e5d76a709fb6915fc9fe71c3  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=279x425 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 15/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+28b3f05f7173f7d4d729d0aca030be66  $OUTDIR/monkey16-im.ppm
+28b3f05f7173f7d4d729d0aca030be66  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=279x425 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 15/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+98a89f07997ce4e40f405416d89af74a  $OUTDIR/monkey16-im.ppm
+98a89f07997ce4e40f405416d89af74a  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=260x397 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 14/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+0dc4c3f3638c08036e56504014cf0cb7  $OUTDIR/monkey16-im.ppm
+0dc4c3f3638c08036e56504014cf0cb7  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=260x397 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 14/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+a5fdd333fe7d574e0a2f7182fe564e8c  $OUTDIR/monkey16-im.ppm
+a5fdd333fe7d574e0a2f7182fe564e8c  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=242x368 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 13/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+42d4f950c74b7afdf062aa2e58dde29b  $OUTDIR/monkey16-im.ppm
+42d4f950c74b7afdf062aa2e58dde29b  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=242x368 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 13/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+d820d4e2d30d9e5f85b3aa897e6277c1  $OUTDIR/monkey16-im.ppm
+d820d4e2d30d9e5f85b3aa897e6277c1  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=223x340 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 12/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+f6713afd557b8339a402ea56d9edf6ee  $OUTDIR/monkey16-im.ppm
+f6713afd557b8339a402ea56d9edf6ee  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=223x340 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 12/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+9071727b659f34bd417f59f80ee520a0  $OUTDIR/monkey16-im.ppm
+9071727b659f34bd417f59f80ee520a0  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=204x312 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 11/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+ef5dc12688b81aa0f7867d70f2df8f09  $OUTDIR/monkey16-im.ppm
+ef5dc12688b81aa0f7867d70f2df8f09  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=204x312 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 11/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+27ff05cd5e736d29ee0581853af30c22  $OUTDIR/monkey16-im.ppm
+27ff05cd5e736d29ee0581853af30c22  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=186x283 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 10/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+fec7b95ad89feb34d549cd0dc4850230  $OUTDIR/monkey16-im.ppm
+fec7b95ad89feb34d549cd0dc4850230  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=186x283 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 10/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+1491f39c868705b8172e5a7dcb8a4624  $OUTDIR/monkey16-im.ppm
+1491f39c868705b8172e5a7dcb8a4624  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=167x255 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 9/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+e1a5293bf24dc2404b9eaa8b31909b85  $OUTDIR/monkey16-im.ppm
+e1a5293bf24dc2404b9eaa8b31909b85  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=167x255 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 9/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+cb5236a5e55fccdcfae33c9120a85d71  $OUTDIR/monkey16-im.ppm
+cb5236a5e55fccdcfae33c9120a85d71  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=130x198 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 7/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+d866ea14897b039d987a6214b513413d  $OUTDIR/monkey16-im.ppm
+d866ea14897b039d987a6214b513413d  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=130x198 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 7/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+e22e54ff22dd36175257b834e98f5cfd  $OUTDIR/monkey16-im.ppm
+e22e54ff22dd36175257b834e98f5cfd  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=111x170 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 6/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+6daa3bae523e7ddd32efbb4f7954741e  $OUTDIR/monkey16-im.ppm
+6daa3bae523e7ddd32efbb4f7954741e  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=111x170 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 6/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+bdf10fdcc7f7a53886c6361ae8126fa2  $OUTDIR/monkey16-im.ppm
+bdf10fdcc7f7a53886c6361ae8126fa2  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=93x141 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 5/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+fa1daab60824a22edc7c2d4b720a2222  $OUTDIR/monkey16-im.ppm
+fa1daab60824a22edc7c2d4b720a2222  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=93x141 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 5/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+dec058674cc3038069066becb5275289  $OUTDIR/monkey16-im.ppm
+dec058674cc3038069066becb5275289  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=74x113 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 4/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+bb46a579bb55ac4abd79bef14196a95c  $OUTDIR/monkey16-im.ppm
+bb46a579bb55ac4abd79bef14196a95c  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=74x113 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 4/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+4cc704df6fb60603cf0b1d4fd7f99a63  $OUTDIR/monkey16-im.ppm
+4cc704df6fb60603cf0b1d4fd7f99a63  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=55x85 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 3/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+c9603eba097a8b8084e31dd836e46d8b  $OUTDIR/monkey16-im.ppm
+c9603eba097a8b8084e31dd836e46d8b  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=55x85 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 3/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+76dfde11603321f0a06caf6b7a632ce6  $OUTDIR/monkey16-im.ppm
+76dfde11603321f0a06caf6b7a632ce6  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=37x56 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 2/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+3298e2ce7f04e944ba5e321669dfabd4  $OUTDIR/monkey16-im.ppm
+3298e2ce7f04e944ba5e321669dfabd4  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=37x56 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 2/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+a22d95103376207094d3e0dea4ae2279  $OUTDIR/monkey16-im.ppm
+a22d95103376207094d3e0dea4ae2279  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=18x28 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 1/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+b640dd3841b8dc6ee8018d3ed33d67a0  $OUTDIR/monkey16-im.ppm
+b640dd3841b8dc6ee8018d3ed33d67a0  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=18x28 $OUTDIR/monkey16-2x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 1/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x1.jpg
+b640dd3841b8dc6ee8018d3ed33d67a0  $OUTDIR/monkey16-im.ppm
+b640dd3841b8dc6ee8018d3ed33d67a0  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+00d9091d98a01522e9bf186d40ca9668  $OUTDIR/monkey16-im.ppm
+00d9091d98a01522e9bf186d40ca9668  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+0903fac1d50d30f9660fe584a230f95f  $OUTDIR/monkey16-im.ppm
+0903fac1d50d30f9660fe584a230f95f  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+a80e9e5c77d2471cac676f9a6f49a056  $OUTDIR/monkey16-im.ppm
+a80e9e5c77d2471cac676f9a6f49a056  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast -define jpeg:fancy-upsampling=off $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -nos -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+6daf689bdadb152c06e2d646cbe814cf  $OUTDIR/monkey16-im.ppm
+6daf689bdadb152c06e2d646cbe814cf  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=298x454 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 16/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+ef4f65d2990ae4d9d37984a57f06b70f  $OUTDIR/monkey16-im.ppm
+ef4f65d2990ae4d9d37984a57f06b70f  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=298x454 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 16/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+a54314c5c69a4ccb4b9b558ceaf94ff6  $OUTDIR/monkey16-im.ppm
+a54314c5c69a4ccb4b9b558ceaf94ff6  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=279x425 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 15/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+26cf04776e4f1eb45f5fc09083ca14cf  $OUTDIR/monkey16-im.ppm
+26cf04776e4f1eb45f5fc09083ca14cf  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=279x425 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 15/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+c3101a41854d5d216a405011c52fd569  $OUTDIR/monkey16-im.ppm
+c3101a41854d5d216a405011c52fd569  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=260x397 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 14/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+ef28ca2c8a693416c10c54e5eb2ee070  $OUTDIR/monkey16-im.ppm
+ef28ca2c8a693416c10c54e5eb2ee070  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=260x397 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 14/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+331e51602fb084ea7a808760651cefff  $OUTDIR/monkey16-im.ppm
+331e51602fb084ea7a808760651cefff  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=242x368 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 13/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+ee42a14a9105fc039a61af50b6fd516d  $OUTDIR/monkey16-im.ppm
+ee42a14a9105fc039a61af50b6fd516d  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=242x368 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 13/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+8dbf40396b3baf95258e570aa408f05f  $OUTDIR/monkey16-im.ppm
+8dbf40396b3baf95258e570aa408f05f  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=223x340 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 12/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+5f1ccce5ca7271f0798b7634b568e4ae  $OUTDIR/monkey16-im.ppm
+5f1ccce5ca7271f0798b7634b568e4ae  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=223x340 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 12/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+25863393b233258faec13a1877027036  $OUTDIR/monkey16-im.ppm
+25863393b233258faec13a1877027036  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=204x312 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 11/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+dc6759df8b75adb460bc9ff34082e673  $OUTDIR/monkey16-im.ppm
+dc6759df8b75adb460bc9ff34082e673  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=204x312 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 11/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+dfd1b6e80aa1624023a22203ed7c6a1f  $OUTDIR/monkey16-im.ppm
+dfd1b6e80aa1624023a22203ed7c6a1f  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=186x283 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 10/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+8c686284e7133256a160b45da1b01ec0  $OUTDIR/monkey16-im.ppm
+8c686284e7133256a160b45da1b01ec0  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=186x283 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 10/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+be5c8f2b8b27ab489f175d6b1e4c5d32  $OUTDIR/monkey16-im.ppm
+be5c8f2b8b27ab489f175d6b1e4c5d32  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=167x255 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 9/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+6507906ca843afca1595871c38d7a91f  $OUTDIR/monkey16-im.ppm
+6507906ca843afca1595871c38d7a91f  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=167x255 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 9/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+17311df189c3784395fd5438f23eb189  $OUTDIR/monkey16-im.ppm
+17311df189c3784395fd5438f23eb189  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=130x198 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 7/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+eb8e6e1335653fa086190743c4634525  $OUTDIR/monkey16-im.ppm
+eb8e6e1335653fa086190743c4634525  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=130x198 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 7/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+0cf294a445b79d93b0c9f44934d4b24d  $OUTDIR/monkey16-im.ppm
+0cf294a445b79d93b0c9f44934d4b24d  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=111x170 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 6/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+5f88d68e2c3611fc9ee8d7cd83ebe765  $OUTDIR/monkey16-im.ppm
+5f88d68e2c3611fc9ee8d7cd83ebe765  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=111x170 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 6/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+98d41e9b297faedb0fd33ceee19acaa3  $OUTDIR/monkey16-im.ppm
+98d41e9b297faedb0fd33ceee19acaa3  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=93x141 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 5/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+3c9ca7bc0673a84b89b2858a3bd95313  $OUTDIR/monkey16-im.ppm
+3c9ca7bc0673a84b89b2858a3bd95313  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=93x141 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 5/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+0d529bc518bbcfcaa8d6e27492a1572b  $OUTDIR/monkey16-im.ppm
+0d529bc518bbcfcaa8d6e27492a1572b  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=74x113 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 4/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+6a3dcb1b0d30a8a3dadd59b79c73b4fb  $OUTDIR/monkey16-im.ppm
+6a3dcb1b0d30a8a3dadd59b79c73b4fb  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast -define jpeg:size=74x113 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -s 4/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+6a3dcb1b0d30a8a3dadd59b79c73b4fb  $OUTDIR/monkey16-im.ppm
+6a3dcb1b0d30a8a3dadd59b79c73b4fb  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=74x113 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 4/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+866937b22cb6311a670482bb617a17c6  $OUTDIR/monkey16-im.ppm
+866937b22cb6311a670482bb617a17c6  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast -define jpeg:fancy-upsampling=off -define jpeg:size=74x113 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -nos -s 4/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+866937b22cb6311a670482bb617a17c6  $OUTDIR/monkey16-im.ppm
+866937b22cb6311a670482bb617a17c6  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=55x85 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 3/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+b32f44090e30c3125260495bf8689c5f  $OUTDIR/monkey16-im.ppm
+b32f44090e30c3125260495bf8689c5f  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=55x85 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 3/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+41295b32049c46bf8b2ef6d58cbed0a1  $OUTDIR/monkey16-im.ppm
+41295b32049c46bf8b2ef6d58cbed0a1  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=37x56 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 2/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+22fce81641e4c62b0d3fdd866aef3e2b  $OUTDIR/monkey16-im.ppm
+22fce81641e4c62b0d3fdd866aef3e2b  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=37x56 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 2/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+5a3debeb074b192c0a1770c40e1b9434  $OUTDIR/monkey16-im.ppm
+5a3debeb074b192c0a1770c40e1b9434  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=18x28 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 1/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+497fb4c672af3257221b47b98cb01420  $OUTDIR/monkey16-im.ppm
+497fb4c672af3257221b47b98cb01420  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=18x28 $OUTDIR/monkey16-1x2.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -nos -s 1/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x2.jpg
+497fb4c672af3257221b47b98cb01420  $OUTDIR/monkey16-im.ppm
+497fb4c672af3257221b47b98cb01420  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+3cc9dc97c6e2cf7bd0d7c709eb755bce  $OUTDIR/monkey16-im.ppm
+3cc9dc97c6e2cf7bd0d7c709eb755bce  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -dc fa -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+2c5e59772281ba1c53af240f226c9873  $OUTDIR/monkey16-im.ppm
+2c5e59772281ba1c53af240f226c9873  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+a64a212eae80d4530628ccb75b599ef8  $OUTDIR/monkey16-im.ppm
+a64a212eae80d4530628ccb75b599ef8  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast -define jpeg:fancy-upsampling=off $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -dc fa -nos -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+59460b10c4133497774d3963a8218bee  $OUTDIR/monkey16-im.ppm
+59460b10c4133497774d3963a8218bee  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=298x454 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -s 16/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+f852a2a86abceb7923b1e6dcea9735cb  $OUTDIR/monkey16-im.ppm
+f852a2a86abceb7923b1e6dcea9735cb  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=298x454 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 16/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+9d5bfbf2e0350a2a66f9fc46c806ca2a  $OUTDIR/monkey16-im.ppm
+9d5bfbf2e0350a2a66f9fc46c806ca2a  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=279x425 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -s 15/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+fd643dbd59a57d82c85825c93a55e3dd  $OUTDIR/monkey16-im.ppm
+fd643dbd59a57d82c85825c93a55e3dd  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=279x425 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 15/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+d89d9732b45e19131638da3688ab02f8  $OUTDIR/monkey16-im.ppm
+d89d9732b45e19131638da3688ab02f8  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=260x397 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -s 14/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+4236340954bda9d3190ff99ed1e41cfa  $OUTDIR/monkey16-im.ppm
+4236340954bda9d3190ff99ed1e41cfa  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=260x397 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 14/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+a9110d0fbfe421f44874a339c560a08d  $OUTDIR/monkey16-im.ppm
+a9110d0fbfe421f44874a339c560a08d  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=242x368 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -s 13/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+7718700dd57f29ccd4395b2d4cb003f3  $OUTDIR/monkey16-im.ppm
+7718700dd57f29ccd4395b2d4cb003f3  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=242x368 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 13/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+4261c313896fec7206ad9ec721b4d32e  $OUTDIR/monkey16-im.ppm
+4261c313896fec7206ad9ec721b4d32e  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=223x340 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -s 12/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+17778474cf6c2f21ec40a56570179486  $OUTDIR/monkey16-im.ppm
+17778474cf6c2f21ec40a56570179486  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=223x340 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 12/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+7b5a7889f594810a95bf105d1a9cde86  $OUTDIR/monkey16-im.ppm
+7b5a7889f594810a95bf105d1a9cde86  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=204x312 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -s 11/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+628a74cd64c71e5b9ea1b07004ffb37d  $OUTDIR/monkey16-im.ppm
+628a74cd64c71e5b9ea1b07004ffb37d  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=204x312 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 11/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+179fde7477642ab43a1c4a02805a0bc6  $OUTDIR/monkey16-im.ppm
+179fde7477642ab43a1c4a02805a0bc6  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=186x283 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -s 10/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+5b5547f1f29b63bf55258c51fdce9336  $OUTDIR/monkey16-im.ppm
+5b5547f1f29b63bf55258c51fdce9336  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=186x283 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 10/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+65d6761c5331e016b59ce389b27ea0b3  $OUTDIR/monkey16-im.ppm
+65d6761c5331e016b59ce389b27ea0b3  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=167x255 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -s 9/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+59a3221144824b4b7bd0620d3e593f1e  $OUTDIR/monkey16-im.ppm
+59a3221144824b4b7bd0620d3e593f1e  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=167x255 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 9/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+99b0d51c828f13436f2d837c6297c7a7  $OUTDIR/monkey16-im.ppm
+99b0d51c828f13436f2d837c6297c7a7  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=130x198 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -s 7/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+ee005781c9d04ba55fbc693a25f32fd5  $OUTDIR/monkey16-im.ppm
+ee005781c9d04ba55fbc693a25f32fd5  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=130x198 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 7/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+ee005781c9d04ba55fbc693a25f32fd5  $OUTDIR/monkey16-im.ppm
+ee005781c9d04ba55fbc693a25f32fd5  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=111x170 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -s 6/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+8ef7f874673444c1e2c02b956757d0c8  $OUTDIR/monkey16-im.ppm
+8ef7f874673444c1e2c02b956757d0c8  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=111x170 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 6/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+8ef7f874673444c1e2c02b956757d0c8  $OUTDIR/monkey16-im.ppm
+8ef7f874673444c1e2c02b956757d0c8  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=93x141 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -s 5/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+63d60f021e0998347b7da68a7f3336f6  $OUTDIR/monkey16-im.ppm
+63d60f021e0998347b7da68a7f3336f6  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=93x141 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 5/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+63d60f021e0998347b7da68a7f3336f6  $OUTDIR/monkey16-im.ppm
+63d60f021e0998347b7da68a7f3336f6  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=74x113 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -s 4/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+ffb076ae2affaf35f4d6e44c52edcf52  $OUTDIR/monkey16-im.ppm
+ffb076ae2affaf35f4d6e44c52edcf52  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast -define jpeg:size=74x113 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -dc fa -s 4/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+9691267f665f8ddba6fc4e605e827a14  $OUTDIR/monkey16-im.ppm
+9691267f665f8ddba6fc4e605e827a14  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=74x113 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 4/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+ffb076ae2affaf35f4d6e44c52edcf52  $OUTDIR/monkey16-im.ppm
+ffb076ae2affaf35f4d6e44c52edcf52  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast -define jpeg:fancy-upsampling=off -define jpeg:size=74x113 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -dc fa -nos -s 4/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+9691267f665f8ddba6fc4e605e827a14  $OUTDIR/monkey16-im.ppm
+9691267f665f8ddba6fc4e605e827a14  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=55x85 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -s 3/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+369ff5c4688c1d7011c40aa93654d949  $OUTDIR/monkey16-im.ppm
+369ff5c4688c1d7011c40aa93654d949  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=55x85 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 3/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+369ff5c4688c1d7011c40aa93654d949  $OUTDIR/monkey16-im.ppm
+369ff5c4688c1d7011c40aa93654d949  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=37x56 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -s 2/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+76603037919b1e6a7ddeeda6fe6bc804  $OUTDIR/monkey16-im.ppm
+76603037919b1e6a7ddeeda6fe6bc804  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=37x56 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 2/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+76603037919b1e6a7ddeeda6fe6bc804  $OUTDIR/monkey16-im.ppm
+76603037919b1e6a7ddeeda6fe6bc804  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=18x28 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -s 1/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+6ede41bdde4358d6e62be47fe612ac38  $OUTDIR/monkey16-im.ppm
+6ede41bdde4358d6e62be47fe612ac38  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:fancy-upsampling=off -define jpeg:size=18x28 $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.ppm
+*** $IMDIR/bin/magick $OUTDIR/monkey16-2x2.jpg $OUTDIR/monkey16-im.icc
+*** $JPEGDIR/bin/djpeg -nos -s 1/8 -icc $OUTDIR/monkey16-djpeg.icc -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-2x2.jpg
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-im.icc
+b06a39d730129122e85c1363ed1bbc9e  $OUTDIR/monkey16-djpeg.icc
+6ede41bdde4358d6e62be47fe612ac38  $OUTDIR/monkey16-im.ppm
+6ede41bdde4358d6e62be47fe612ac38  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+34e2ac1fb96f9c7ff1a1539b642e7aa1  $OUTDIR/monkey16-im.ppm
+34e2ac1fb96f9c7ff1a1539b642e7aa1  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+b5001265d445280b9f1e60fa248a7248  $OUTDIR/monkey16-im.ppm
+b5001265d445280b9f1e60fa248a7248  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=298x454 $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 16/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+6819a381ced2bea8163c210d39a67d9d  $OUTDIR/monkey16-im.ppm
+6819a381ced2bea8163c210d39a67d9d  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=279x425 $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 15/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+96f8f655ba9776ed7d04f7d0b53b4e07  $OUTDIR/monkey16-im.ppm
+96f8f655ba9776ed7d04f7d0b53b4e07  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=260x397 $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 14/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+66c77ae501f1da6deb89d64462911e14  $OUTDIR/monkey16-im.ppm
+66c77ae501f1da6deb89d64462911e14  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=242x368 $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 13/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+5cedb12c5f0fd14a6cd839cdcbbb2b98  $OUTDIR/monkey16-im.ppm
+5cedb12c5f0fd14a6cd839cdcbbb2b98  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=223x340 $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 12/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+927a38ac496727be44d5f6e2ec0b1d42  $OUTDIR/monkey16-im.ppm
+927a38ac496727be44d5f6e2ec0b1d42  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=204x312 $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 11/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+407de644135b7bc5d63ff8f43d8af4bc  $OUTDIR/monkey16-im.ppm
+407de644135b7bc5d63ff8f43d8af4bc  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=186x283 $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 10/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+d572a75e13e199eab4f9ee9533de6c87  $OUTDIR/monkey16-im.ppm
+d572a75e13e199eab4f9ee9533de6c87  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=167x255 $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 9/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+764563cd126482ee1ca4e59e3a70f9d1  $OUTDIR/monkey16-im.ppm
+764563cd126482ee1ca4e59e3a70f9d1  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=130x198 $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 7/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+a1d32c7b007b9954a34823cf1239a214  $OUTDIR/monkey16-im.ppm
+a1d32c7b007b9954a34823cf1239a214  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=111x170 $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 6/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+5b057c5d3e28826743bab72ea7dc6b8a  $OUTDIR/monkey16-im.ppm
+5b057c5d3e28826743bab72ea7dc6b8a  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=93x141 $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 5/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+0f5c394e0f25af913525e801241f38fb  $OUTDIR/monkey16-im.ppm
+0f5c394e0f25af913525e801241f38fb  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=74x113 $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 4/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+ec8963a0b8ce96f6db651613e70fadf4  $OUTDIR/monkey16-im.ppm
+ec8963a0b8ce96f6db651613e70fadf4  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=55x85 $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 3/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+9dfb2217b0f940d0f3797a12bdc2a81f  $OUTDIR/monkey16-im.ppm
+9dfb2217b0f940d0f3797a12bdc2a81f  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=37x56 $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 2/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+f7f1669a6be50d72f8c2c3102180726c  $OUTDIR/monkey16-im.ppm
+f7f1669a6be50d72f8c2c3102180726c  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=18x28 $OUTDIR/monkey16-4x1.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 1/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-4x1.jpg
+e1ebc9fe80413edf91a4a916c89d0c39  $OUTDIR/monkey16-im.ppm
+e1ebc9fe80413edf91a4a916c89d0c39  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+ca254d7e42f54fbd5de5268f3a712049  $OUTDIR/monkey16-im.ppm
+ca254d7e42f54fbd5de5268f3a712049  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -dc fa -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+20d14d8693a30ccd6e3e526303c402e7  $OUTDIR/monkey16-im.ppm
+20d14d8693a30ccd6e3e526303c402e7  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=298x454 $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 16/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+9c9d4833a16258e5448ea2ba5697adf1  $OUTDIR/monkey16-im.ppm
+9c9d4833a16258e5448ea2ba5697adf1  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=279x425 $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 15/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+ded3e0b5b2f8238f5ca6be4eebb82b4b  $OUTDIR/monkey16-im.ppm
+ded3e0b5b2f8238f5ca6be4eebb82b4b  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=260x397 $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 14/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+da2fd275460d9d8484181eaf48360985  $OUTDIR/monkey16-im.ppm
+da2fd275460d9d8484181eaf48360985  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=242x368 $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 13/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+d71d39cf3eab047d277c53daa091723d  $OUTDIR/monkey16-im.ppm
+d71d39cf3eab047d277c53daa091723d  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=223x340 $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 12/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+c68a53d7eab4828e0caf8265ae84dd3d  $OUTDIR/monkey16-im.ppm
+c68a53d7eab4828e0caf8265ae84dd3d  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=204x312 $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 11/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+2b208caf5ab656b8ff05845b29f92fa8  $OUTDIR/monkey16-im.ppm
+2b208caf5ab656b8ff05845b29f92fa8  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=186x283 $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 10/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+7a8c7f7215f32ca0347391e734b87b38  $OUTDIR/monkey16-im.ppm
+7a8c7f7215f32ca0347391e734b87b38  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=167x255 $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 9/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+3b088e60e8c45e300fe64a36b81a7206  $OUTDIR/monkey16-im.ppm
+3b088e60e8c45e300fe64a36b81a7206  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=130x198 $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 7/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+74fef5efd784a51e3987923a0110b74d  $OUTDIR/monkey16-im.ppm
+74fef5efd784a51e3987923a0110b74d  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=111x170 $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 6/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+365736d16e19c5fe3ad47a3f8d0ef4f0  $OUTDIR/monkey16-im.ppm
+365736d16e19c5fe3ad47a3f8d0ef4f0  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=93x141 $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 5/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+a022d06ad049a757fe5386da73a02504  $OUTDIR/monkey16-im.ppm
+a022d06ad049a757fe5386da73a02504  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=74x113 $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 4/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+d3bebe25f3d23e86116d09f5d96e5379  $OUTDIR/monkey16-im.ppm
+d3bebe25f3d23e86116d09f5d96e5379  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=55x85 $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 3/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+29f98d9870d1a4b9106d547a4e3a4a1d  $OUTDIR/monkey16-im.ppm
+29f98d9870d1a4b9106d547a4e3a4a1d  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=37x56 $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 2/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+c31dc76b5189830510109eda9ce66066  $OUTDIR/monkey16-im.ppm
+c31dc76b5189830510109eda9ce66066  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick -define jpeg:size=18x28 $OUTDIR/monkey16-1x4.jpg $OUTDIR/monkey16-im.ppm
+*** $JPEGDIR/bin/djpeg -s 1/8 -outf $OUTDIR/monkey16-djpeg.ppm $OUTDIR/monkey16-1x4.jpg
+0f5578bab72b703116e7e08754b76ce4  $OUTDIR/monkey16-im.ppm
+0f5578bab72b703116e7e08754b76ce4  $OUTDIR/monkey16-djpeg.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+c9c9920a5aa42a5fc073ea3bef618bb4  $OUTDIR/monkey16-im.pgm
+c9c9920a5aa42a5fc073ea3bef618bb4  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:dct-method=ifast $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -dc fa -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+fb0f803beb44c76dc187861e5b7c5c74  $OUTDIR/monkey16-im.pgm
+fb0f803beb44c76dc187861e5b7c5c74  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=298x454 $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -s 16/8 -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+6518c12584f0063b149814de5bff48da  $OUTDIR/monkey16-im.pgm
+6518c12584f0063b149814de5bff48da  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=279x425 $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -s 15/8 -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+36bc6719184ebaec1a30f2f6b786cc67  $OUTDIR/monkey16-im.pgm
+36bc6719184ebaec1a30f2f6b786cc67  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=260x397 $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -s 14/8 -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+b88427135a951e3106c0483fe2ef7089  $OUTDIR/monkey16-im.pgm
+b88427135a951e3106c0483fe2ef7089  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=242x368 $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -s 13/8 -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+01c19a5a24f08deb1ad1ba3487bebcf7  $OUTDIR/monkey16-im.pgm
+01c19a5a24f08deb1ad1ba3487bebcf7  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=223x340 $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -s 12/8 -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+ea137e74e3955638fb566c969d00b1f0  $OUTDIR/monkey16-im.pgm
+ea137e74e3955638fb566c969d00b1f0  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=204x312 $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -s 11/8 -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+ff5736e46453643e5755d357605055c6  $OUTDIR/monkey16-im.pgm
+ff5736e46453643e5755d357605055c6  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=186x283 $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -s 10/8 -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+8fd00b4b893265f9ca236ca087239a8c  $OUTDIR/monkey16-im.pgm
+8fd00b4b893265f9ca236ca087239a8c  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=167x255 $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -s 9/8 -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+62d803f0bfbd9b1cf2deb3d411a7357f  $OUTDIR/monkey16-im.pgm
+62d803f0bfbd9b1cf2deb3d411a7357f  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=130x198 $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -s 7/8 -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+caf9aad1823b8843e41332146021e8d5  $OUTDIR/monkey16-im.pgm
+caf9aad1823b8843e41332146021e8d5  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=111x170 $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -s 6/8 -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+0818d152c32df155550cf328f03f56b4  $OUTDIR/monkey16-im.pgm
+0818d152c32df155550cf328f03f56b4  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=93x141 $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -s 5/8 -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+56aead1f32dd10bd79118a40a4efc309  $OUTDIR/monkey16-im.pgm
+56aead1f32dd10bd79118a40a4efc309  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=74x113 $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -s 4/8 -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+e8b7568b4528d2db8f39abdb9cef83c0  $OUTDIR/monkey16-im.pgm
+e8b7568b4528d2db8f39abdb9cef83c0  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=55x85 $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -s 3/8 -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+90e179bb398298a134a3746b54d9c4f0  $OUTDIR/monkey16-im.pgm
+90e179bb398298a134a3746b54d9c4f0  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=37x56 $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -s 2/8 -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+d1f36e3aeb091186f6bb96e254c10ec2  $OUTDIR/monkey16-im.pgm
+d1f36e3aeb091186f6bb96e254c10ec2  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick -define jpeg:size=18x28 $OUTDIR/monkey16-gray.jpg $OUTDIR/monkey16-im.pgm
+*** $JPEGDIR/bin/djpeg -s 1/8 -outf $OUTDIR/monkey16-djpeg.pgm $OUTDIR/monkey16-gray.jpg
+c040f2ba33c8fd45dcc4d1c9cff24697  $OUTDIR/monkey16-im.pgm
+c040f2ba33c8fd45dcc4d1c9cff24697  $OUTDIR/monkey16-djpeg.pgm
+
+*** $IMDIR/bin/magick $IMGDIR/testorig.ppm -depth 2 $OUTDIR/testorig-2.ppm
+*** $IMDIR/bin/magick $IMGDIR/testorig.pgm -depth 2 $OUTDIR/testorig-2.pgm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -rgb -outf $OUTDIR/testorig-2-rgb.jpg $OUTDIR/testorig-2.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-2-rgb.jpg -depth 8 $OUTDIR/testorig-2-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-2-djpeg.ppm $OUTDIR/testorig-2-rgb.jpg
+f59020d9570359ef2795e503ba634719  $OUTDIR/testorig-2-im.ppm
+f59020d9570359ef2795e503ba634719  $OUTDIR/testorig-2-djpeg.ppm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -outf $OUTDIR/testorig-2-gray.jpg $OUTDIR/testorig-2.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-2-gray.jpg -depth 8 $OUTDIR/testorig-2-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-2-djpeg.pgm $OUTDIR/testorig-2-gray.jpg
+fe032dbd983f9592a7c34e0ca2379950  $OUTDIR/testorig-2-im.pgm
+fe032dbd983f9592a7c34e0ca2379950  $OUTDIR/testorig-2-djpeg.pgm
+
+*** $IMDIR/bin/magick $IMGDIR/testorig.ppm -depth 3 $OUTDIR/testorig-3.ppm
+*** $IMDIR/bin/magick $IMGDIR/testorig.pgm -depth 3 $OUTDIR/testorig-3.pgm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -rgb -outf $OUTDIR/testorig-3-rgb.jpg $OUTDIR/testorig-3.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-3-rgb.jpg -depth 8 $OUTDIR/testorig-3-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-3-djpeg.ppm $OUTDIR/testorig-3-rgb.jpg
+6f0c4e757d6030bff6b07346681ea5b2  $OUTDIR/testorig-3-im.ppm
+6f0c4e757d6030bff6b07346681ea5b2  $OUTDIR/testorig-3-djpeg.ppm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -outf $OUTDIR/testorig-3-gray.jpg $OUTDIR/testorig-3.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-3-gray.jpg -depth 8 $OUTDIR/testorig-3-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-3-djpeg.pgm $OUTDIR/testorig-3-gray.jpg
+0d5fa38b77b24b07fc3c502f9a4eb2f0  $OUTDIR/testorig-3-im.pgm
+0d5fa38b77b24b07fc3c502f9a4eb2f0  $OUTDIR/testorig-3-djpeg.pgm
+
+*** $IMDIR/bin/magick $IMGDIR/testorig.ppm -depth 4 $OUTDIR/testorig-4.ppm
+*** $IMDIR/bin/magick $IMGDIR/testorig.pgm -depth 4 $OUTDIR/testorig-4.pgm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -rgb -outf $OUTDIR/testorig-4-rgb.jpg $OUTDIR/testorig-4.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-4-rgb.jpg -depth 8 $OUTDIR/testorig-4-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-4-djpeg.ppm $OUTDIR/testorig-4-rgb.jpg
+380f5d6b4fccf3971e8104273d6d2fcd  $OUTDIR/testorig-4-im.ppm
+380f5d6b4fccf3971e8104273d6d2fcd  $OUTDIR/testorig-4-djpeg.ppm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -outf $OUTDIR/testorig-4-gray.jpg $OUTDIR/testorig-4.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-4-gray.jpg -depth 8 $OUTDIR/testorig-4-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-4-djpeg.pgm $OUTDIR/testorig-4-gray.jpg
+582cab4af7cb0fc4298c5f67a83824c2  $OUTDIR/testorig-4-im.pgm
+582cab4af7cb0fc4298c5f67a83824c2  $OUTDIR/testorig-4-djpeg.pgm
+
+*** $IMDIR/bin/magick $IMGDIR/testorig.ppm -depth 5 $OUTDIR/testorig-5.ppm
+*** $IMDIR/bin/magick $IMGDIR/testorig.pgm -depth 5 $OUTDIR/testorig-5.pgm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -rgb -outf $OUTDIR/testorig-5-rgb.jpg $OUTDIR/testorig-5.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-5-rgb.jpg -depth 8 $OUTDIR/testorig-5-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-5-djpeg.ppm $OUTDIR/testorig-5-rgb.jpg
+33496803ee416551a21ead116cc7fa5f  $OUTDIR/testorig-5-im.ppm
+33496803ee416551a21ead116cc7fa5f  $OUTDIR/testorig-5-djpeg.ppm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -outf $OUTDIR/testorig-5-gray.jpg $OUTDIR/testorig-5.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-5-gray.jpg -depth 8 $OUTDIR/testorig-5-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-5-djpeg.pgm $OUTDIR/testorig-5-gray.jpg
+47256f162bd326742e3b90f5c155c571  $OUTDIR/testorig-5-im.pgm
+47256f162bd326742e3b90f5c155c571  $OUTDIR/testorig-5-djpeg.pgm
+
+*** $IMDIR/bin/magick $IMGDIR/testorig.ppm -depth 6 $OUTDIR/testorig-6.ppm
+*** $IMDIR/bin/magick $IMGDIR/testorig.pgm -depth 6 $OUTDIR/testorig-6.pgm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -rgb -outf $OUTDIR/testorig-6-rgb.jpg $OUTDIR/testorig-6.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-6-rgb.jpg -depth 8 $OUTDIR/testorig-6-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-6-djpeg.ppm $OUTDIR/testorig-6-rgb.jpg
+0639906c29abb809c9b6b3b5202914c4  $OUTDIR/testorig-6-im.ppm
+0639906c29abb809c9b6b3b5202914c4  $OUTDIR/testorig-6-djpeg.ppm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -outf $OUTDIR/testorig-6-gray.jpg $OUTDIR/testorig-6.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-6-gray.jpg -depth 8 $OUTDIR/testorig-6-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-6-djpeg.pgm $OUTDIR/testorig-6-gray.jpg
+2a93acde484cb708f57631fd52bcb184  $OUTDIR/testorig-6-im.pgm
+2a93acde484cb708f57631fd52bcb184  $OUTDIR/testorig-6-djpeg.pgm
+
+*** $IMDIR/bin/magick $IMGDIR/testorig.ppm -depth 7 $OUTDIR/testorig-7.ppm
+*** $IMDIR/bin/magick $IMGDIR/testorig.pgm -depth 7 $OUTDIR/testorig-7.pgm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -rgb -outf $OUTDIR/testorig-7-rgb.jpg $OUTDIR/testorig-7.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-7-rgb.jpg -depth 8 $OUTDIR/testorig-7-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-7-djpeg.ppm $OUTDIR/testorig-7-rgb.jpg
+2542ccc5f274557d1c1aa0db39bd9961  $OUTDIR/testorig-7-im.ppm
+2542ccc5f274557d1c1aa0db39bd9961  $OUTDIR/testorig-7-djpeg.ppm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -outf $OUTDIR/testorig-7-gray.jpg $OUTDIR/testorig-7.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-7-gray.jpg -depth 8 $OUTDIR/testorig-7-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-7-djpeg.pgm $OUTDIR/testorig-7-gray.jpg
+526911d2d84050cb7b2a0292ea4065fb  $OUTDIR/testorig-7-im.pgm
+526911d2d84050cb7b2a0292ea4065fb  $OUTDIR/testorig-7-djpeg.pgm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -rgb -outf $OUTDIR/testorig-rgb.jpg $IMGDIR/testorig.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-rgb.jpg $OUTDIR/testorig-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-djpeg.ppm $OUTDIR/testorig-rgb.jpg
+b8d537ed31ee5a1e39a19a93c5b16a1a  $OUTDIR/testorig-im.ppm
+b8d537ed31ee5a1e39a19a93c5b16a1a  $OUTDIR/testorig-djpeg.ppm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -outf $OUTDIR/testorig-gray.jpg $IMGDIR/testorig.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/testorig-gray.jpg $OUTDIR/testorig-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/testorig-djpeg.pgm $OUTDIR/testorig-gray.jpg
+d94a577e30ea2352b4695ef851d0dbc6  $OUTDIR/testorig-im.pgm
+d94a577e30ea2352b4695ef851d0dbc6  $OUTDIR/testorig-djpeg.pgm
+
+*** $IMDIR/bin/magick $IMGDIR/monkey16.ppm -depth 9 -depth 8 $OUTDIR/monkey16-9.ppm
+*** $IMDIR/bin/magick $IMGDIR/monkey16.pgm -depth 9 -depth 8 $OUTDIR/monkey16-9.pgm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -rgb -outf $OUTDIR/monkey16-9-rgb.jpg $OUTDIR/monkey16-9.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-9-rgb.jpg $OUTDIR/monkey16-9-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-9-djpeg.ppm $OUTDIR/monkey16-9-rgb.jpg
+62cb9f1e1f952bcc40bb1ceaf9f9f3a3  $OUTDIR/monkey16-9-im.ppm
+62cb9f1e1f952bcc40bb1ceaf9f9f3a3  $OUTDIR/monkey16-9-djpeg.ppm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -outf $OUTDIR/monkey16-9-gray.jpg $OUTDIR/monkey16-9.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-9-gray.jpg $OUTDIR/monkey16-9-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-9-djpeg.pgm $OUTDIR/monkey16-9-gray.jpg
+0a5ccfc6c0adb03fc53c18c8f4ec9032  $OUTDIR/monkey16-9-im.pgm
+0a5ccfc6c0adb03fc53c18c8f4ec9032  $OUTDIR/monkey16-9-djpeg.pgm
+
+*** $IMDIR/bin/magick $IMGDIR/monkey16.ppm -depth 10 -depth 8 $OUTDIR/monkey16-10.ppm
+*** $IMDIR/bin/magick $IMGDIR/monkey16.pgm -depth 10 -depth 8 $OUTDIR/monkey16-10.pgm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -rgb -outf $OUTDIR/monkey16-10-rgb.jpg $OUTDIR/monkey16-10.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-10-rgb.jpg $OUTDIR/monkey16-10-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-10-djpeg.ppm $OUTDIR/monkey16-10-rgb.jpg
+30ba6e5d09a0851e34263052c3921bd1  $OUTDIR/monkey16-10-im.ppm
+30ba6e5d09a0851e34263052c3921bd1  $OUTDIR/monkey16-10-djpeg.ppm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -outf $OUTDIR/monkey16-10-gray.jpg $OUTDIR/monkey16-10.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-10-gray.jpg $OUTDIR/monkey16-10-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-10-djpeg.pgm $OUTDIR/monkey16-10-gray.jpg
+c10a670d226eee60165e62ea6ba64bca  $OUTDIR/monkey16-10-im.pgm
+c10a670d226eee60165e62ea6ba64bca  $OUTDIR/monkey16-10-djpeg.pgm
+
+*** $IMDIR/bin/magick $IMGDIR/monkey16.ppm -depth 11 -depth 8 $OUTDIR/monkey16-11.ppm
+*** $IMDIR/bin/magick $IMGDIR/monkey16.pgm -depth 11 -depth 8 $OUTDIR/monkey16-11.pgm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -rgb -outf $OUTDIR/monkey16-11-rgb.jpg $OUTDIR/monkey16-11.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-11-rgb.jpg $OUTDIR/monkey16-11-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-11-djpeg.ppm $OUTDIR/monkey16-11-rgb.jpg
+073bc72f6e14617b5202469fbdc0a315  $OUTDIR/monkey16-11-im.ppm
+073bc72f6e14617b5202469fbdc0a315  $OUTDIR/monkey16-11-djpeg.ppm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -outf $OUTDIR/monkey16-11-gray.jpg $OUTDIR/monkey16-11.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-11-gray.jpg $OUTDIR/monkey16-11-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-11-djpeg.pgm $OUTDIR/monkey16-11-gray.jpg
+35a1d1af8bdd2751b7827d0a23c5ce01  $OUTDIR/monkey16-11-im.pgm
+35a1d1af8bdd2751b7827d0a23c5ce01  $OUTDIR/monkey16-11-djpeg.pgm
+
+*** $IMDIR/bin/magick $IMGDIR/monkey16.ppm -depth 12 -depth 8 $OUTDIR/monkey16-12.ppm
+*** $IMDIR/bin/magick $IMGDIR/monkey16.pgm -depth 12 -depth 8 $OUTDIR/monkey16-12.pgm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -rgb -outf $OUTDIR/monkey16-12-rgb.jpg $OUTDIR/monkey16-12.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-12-rgb.jpg $OUTDIR/monkey16-12-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-12-djpeg.ppm $OUTDIR/monkey16-12-rgb.jpg
+d3b569eb696ed9b44d5929fbf0cd42b0  $OUTDIR/monkey16-12-im.ppm
+d3b569eb696ed9b44d5929fbf0cd42b0  $OUTDIR/monkey16-12-djpeg.ppm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -outf $OUTDIR/monkey16-12-gray.jpg $OUTDIR/monkey16-12.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-12-gray.jpg $OUTDIR/monkey16-12-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-12-djpeg.pgm $OUTDIR/monkey16-12-gray.jpg
+6026af9c26f818ad4c04c243ecc95b9e  $OUTDIR/monkey16-12-im.pgm
+6026af9c26f818ad4c04c243ecc95b9e  $OUTDIR/monkey16-12-djpeg.pgm
+
+*** $IMDIR/bin/magick $IMGDIR/monkey16.ppm -depth 13 -depth 8 $OUTDIR/monkey16-13.ppm
+*** $IMDIR/bin/magick $IMGDIR/monkey16.pgm -depth 13 -depth 8 $OUTDIR/monkey16-13.pgm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -rgb -outf $OUTDIR/monkey16-13-rgb.jpg $OUTDIR/monkey16-13.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-13-rgb.jpg $OUTDIR/monkey16-13-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-13-djpeg.ppm $OUTDIR/monkey16-13-rgb.jpg
+327025bb6e5eb488524358208d44fb0f  $OUTDIR/monkey16-13-im.ppm
+327025bb6e5eb488524358208d44fb0f  $OUTDIR/monkey16-13-djpeg.ppm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -outf $OUTDIR/monkey16-13-gray.jpg $OUTDIR/monkey16-13.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-13-gray.jpg $OUTDIR/monkey16-13-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-13-djpeg.pgm $OUTDIR/monkey16-13-gray.jpg
+e95b33124786e6bb4d7712ab57d2c8e5  $OUTDIR/monkey16-13-im.pgm
+e95b33124786e6bb4d7712ab57d2c8e5  $OUTDIR/monkey16-13-djpeg.pgm
+
+*** $IMDIR/bin/magick $IMGDIR/monkey16.ppm -depth 14 -depth 8 $OUTDIR/monkey16-14.ppm
+*** $IMDIR/bin/magick $IMGDIR/monkey16.pgm -depth 14 -depth 8 $OUTDIR/monkey16-14.pgm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -rgb -outf $OUTDIR/monkey16-14-rgb.jpg $OUTDIR/monkey16-14.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-14-rgb.jpg $OUTDIR/monkey16-14-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-14-djpeg.ppm $OUTDIR/monkey16-14-rgb.jpg
+8f78e3182f39d314a7c51751f9381d49  $OUTDIR/monkey16-14-im.ppm
+8f78e3182f39d314a7c51751f9381d49  $OUTDIR/monkey16-14-djpeg.ppm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -outf $OUTDIR/monkey16-14-gray.jpg $OUTDIR/monkey16-14.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-14-gray.jpg $OUTDIR/monkey16-14-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-14-djpeg.pgm $OUTDIR/monkey16-14-gray.jpg
+91269638e83cce815adafabc108f98ca  $OUTDIR/monkey16-14-im.pgm
+91269638e83cce815adafabc108f98ca  $OUTDIR/monkey16-14-djpeg.pgm
+
+*** $IMDIR/bin/magick $IMGDIR/monkey16.ppm -depth 15 -depth 8 $OUTDIR/monkey16-15.ppm
+*** $IMDIR/bin/magick $IMGDIR/monkey16.pgm -depth 15 -depth 8 $OUTDIR/monkey16-15.pgm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -rgb -outf $OUTDIR/monkey16-15-rgb.jpg $OUTDIR/monkey16-15.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-15-rgb.jpg $OUTDIR/monkey16-15-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-15-djpeg.ppm $OUTDIR/monkey16-15-rgb.jpg
+eb0ac8b2a243e8e7937e490bb69a6cd2  $OUTDIR/monkey16-15-im.ppm
+eb0ac8b2a243e8e7937e490bb69a6cd2  $OUTDIR/monkey16-15-djpeg.ppm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -outf $OUTDIR/monkey16-15-gray.jpg $OUTDIR/monkey16-15.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-15-gray.jpg $OUTDIR/monkey16-15-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-15-djpeg.pgm $OUTDIR/monkey16-15-gray.jpg
+19daf4492089d4ae0edb86ef537b8f7f  $OUTDIR/monkey16-15-im.pgm
+19daf4492089d4ae0edb86ef537b8f7f  $OUTDIR/monkey16-15-djpeg.pgm
+
+*** $IMDIR/bin/magick $IMGDIR/monkey16.ppm -depth 16 -depth 8 $OUTDIR/monkey16-16.ppm
+*** $IMDIR/bin/magick $IMGDIR/monkey16.pgm -depth 16 -depth 8 $OUTDIR/monkey16-16.pgm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -rgb -outf $OUTDIR/monkey16-16-rgb.jpg $OUTDIR/monkey16-16.ppm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-16-rgb.jpg $OUTDIR/monkey16-16-im.ppm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-16-djpeg.ppm $OUTDIR/monkey16-16-rgb.jpg
+ccb30204156b63ebb9ea83fdadf69066  $OUTDIR/monkey16-16-im.ppm
+ccb30204156b63ebb9ea83fdadf69066  $OUTDIR/monkey16-16-djpeg.ppm
+
+*** $JPEGDIR/bin/cjpeg -q 100 -sa 1x1 -outf $OUTDIR/monkey16-16-gray.jpg $OUTDIR/monkey16-16.pgm
+
+*** $IMDIR/bin/magick $OUTDIR/monkey16-16-gray.jpg $OUTDIR/monkey16-16-im.pgm
+*** $JPEGDIR/bin/djpeg -outf $OUTDIR/monkey16-16-djpeg.pgm $OUTDIR/monkey16-16-gray.jpg
+45206eda694fa43f44ac4b1689a68d86  $OUTDIR/monkey16-16-im.pgm
+45206eda694fa43f44ac4b1689a68d86  $OUTDIR/monkey16-16-djpeg.pgm
+
+GREAT SUCCESS!

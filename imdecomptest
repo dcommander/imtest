@@ -1,0 +1,297 @@
+#/bin/bash
+
+set -u
+set -e
+trap onexit INT
+trap onexit TERM
+trap onexit EXIT
+
+OUTDIR=`mktemp -d /tmp/__imdecomptest_output.XXXXXX`
+
+onexit()
+{
+	if [ -d $OUTDIR ]; then
+		rm -rf $OUTDIR
+	fi
+}
+
+usage()
+{
+	echo "USAGE: $0 <Version>"
+	echo
+	echo Version:
+	echo 3.1.x = Test build of ImageMagick with libjpeg-turbo 3.1.x
+	echo 3.0.x = Test build of ImageMagick with libjpeg-turbo 3.0.x
+	echo 2.1.x = Test build of ImageMagick with libjpeg-turbo 2.1.x
+	echo "ijg = Test build of ImageMagick with libjpeg v6b and Ken Murchison's"
+	echo "      lossless JPEG patch"
+	exit 1
+}
+
+if [ $# -lt 1 ]; then
+	usage
+fi
+
+if [ ! "$1" = "3.1.x" -a ! "$1" = "3.0.x" -a ! "$1" = "2.1.x" -a \
+	! "$1" = "ijg" ]; then
+	usage
+fi
+
+runme()
+{
+	echo \*\*\* $* | sed "s@$JPEGDIR@\$JPEGDIR@g" | sed "s@$IMDIR@\$IMDIR@g" | \
+		sed "s@$IMGDIR@\$IMGDIR@g" | sed "s@$OUTDIR@\$OUTDIR@g"
+	"$@"
+}
+
+SCRIPTDIR=$(dirname "$(realpath "$0")")
+IMGDIR=$SCRIPTDIR/images
+if [ "$1" = "ijg" ]; then
+	JPEGDIR=$SCRIPTDIR/build/ijg-lossless
+else
+	JPEGDIR=$SCRIPTDIR/build/libjpeg-turbo-$1
+fi
+IMDIR=$SCRIPTDIR/build/ImageMagick-$1
+
+if [ -d $OUTDIR ]; then
+	rm -rf $OUTDIR
+fi
+mkdir -p $OUTDIR
+
+exec >$SCRIPTDIR/imdecomptest-$1.log 2>&1
+
+for precision in 8 12; do
+	if [ $precision -le 8 ]; then
+		RGBIMG=$IMGDIR/testorig.ppm
+		GRAYIMG=$IMGDIR/testorig.pgm
+	else
+		RGBIMG=$IMGDIR/monkey16.ppm
+		GRAYIMG=$IMGDIR/monkey16.pgm
+	fi
+	prearg=
+	if [ ! $precision -eq 8 ]; then
+		prearg="-pre $precision"
+		if [ "$1" = "2.1.x" ]; then
+			prearg=
+		elif [ "$1" = "ijg" ]; then
+			prearg=
+			runme $IMDIR/bin/magick $RGBIMG -depth $precision -depth 8 \
+				$OUTDIR/`basename $RGBIMG .ppm`-$precision.ppm
+			RGBIMG=$OUTDIR/`basename $RGBIMG .ppm`-$precision.ppm
+			runme $IMDIR/bin/magick $GRAYIMG -depth $precision -depth 8 \
+				$OUTDIR/`basename $GRAYIMG .pgm`-$precision.pgm
+			GRAYIMG=$OUTDIR/`basename $GRAYIMG .pgm`-$precision.pgm
+			echo
+		fi
+	fi
+	DIMENSIONS=`$IMDIR/bin/identify -format "%w %h" $RGBIMG`
+	WIDTH=${DIMENSIONS%% *}
+	HEIGHT=${DIMENSIONS#* }
+
+	for samp in 1x1 2x1 1x2 2x2 4x1 1x4; do
+		samparg=
+		iccarg=
+		if [ "$samp" = "2x2" -a ! "$1" = "ijg" ]; then
+			iccarg="-icc $IMGDIR/test1.icc"
+		else
+			samparg="-sa $samp"
+		fi
+
+		runme $JPEGDIR/bin/cjpeg $prearg $samparg $iccarg \
+			-outf $OUTDIR/`basename $RGBIMG .ppm`-$samp.jpg $RGBIMG
+	done
+	runme $JPEGDIR/bin/cjpeg $prearg \
+		-outf $OUTDIR/`basename $GRAYIMG .pgm`-gray.jpg $GRAYIMG
+	echo
+
+	for samp in 1x1 2x1 1x2 2x2 4x1 1x4 gray; do
+		for scale_num in 8 16 15 14 13 12 11 10 9 7 6 5 4 3 2 1; do
+			scalearg=
+			scaleargim=
+			if [ ! $scale_num -eq 8 ]; then
+				scalearg="-s $scale_num/8"
+				scaleargim="-define jpeg:size=$(($WIDTH * $scale_num / 8))x$(($HEIGHT * $scale_num / 8))"
+			fi
+
+			for nsarg in "" "-nos"; do
+				if [[ "$nsarg" = "-nos" && "$samp" != "2x1" && "$samp" != "2x2" && \
+					"$samp" != "1x2" ]]; then
+					continue
+				fi
+				nsargim=
+				if [ "$nsarg" = "-nos" ]; then
+					nsargim="-define jpeg:fancy-upsampling=off"
+				fi
+
+				for dctarg in "" "-dc fa"; do
+					if [[ "$dctarg" = "-dc fa" && \
+						("$scalearg" != "-s 4/8" || \
+							("$samp" != "2x2" && "$samp" != "1x2")) && \
+						"$scalearg" != "" ]]; then
+						continue
+					fi
+					dctargim=
+					if [ "$dctarg" = "-dc fa" ]; then
+						dctargim="-define jpeg:dct-method=ifast"
+					fi
+
+					if [ "$samp" = "gray" ]; then
+
+						basename=`basename $GRAYIMG .pgm`
+						runme $IMDIR/bin/magick $dctargim $nsargim $scaleargim \
+							$OUTDIR/${basename}-$samp.jpg $OUTDIR/${basename}-im.pgm
+						runme $JPEGDIR/bin/djpeg $dctarg $nsarg $scalearg \
+							-outf $OUTDIR/${basename}-djpeg.pgm $OUTDIR/${basename}-$samp.jpg
+						md5sum $OUTDIR/${basename}-im.pgm $OUTDIR/${basename}-djpeg.pgm | \
+							sed "s@$OUTDIR@\$OUTDIR@g"
+						cmp $OUTDIR/${basename}-im.pgm $OUTDIR/${basename}-djpeg.pgm
+						rm $OUTDIR/${basename}-im.pgm $OUTDIR/${basename}-djpeg.pgm
+						echo
+
+					else
+
+						basename=`basename $RGBIMG .ppm`
+						runme $IMDIR/bin/magick $dctargim $nsargim $scaleargim \
+							$OUTDIR/${basename}-$samp.jpg $OUTDIR/${basename}-im.ppm
+						iccarg=
+						if [ "$samp" = "2x2" -a ! "$1" = "ijg" ]; then
+							runme $IMDIR/bin/magick $OUTDIR/${basename}-$samp.jpg \
+								$OUTDIR/${basename}-im.icc
+							iccarg="-icc $OUTDIR/${basename}-djpeg.icc"
+						fi
+						runme $JPEGDIR/bin/djpeg $dctarg $nsarg $scalearg $iccarg \
+							-outf $OUTDIR/${basename}-djpeg.ppm $OUTDIR/${basename}-$samp.jpg
+						if [ "$samp" = "2x2" -a ! "$1" = "ijg" ]; then
+							md5sum $OUTDIR/${basename}-im.icc \
+								$OUTDIR/${basename}-djpeg.icc | sed "s@$OUTDIR@\$OUTDIR@g"
+							cmp $OUTDIR/${basename}-im.icc $OUTDIR/${basename}-djpeg.icc
+							rm $OUTDIR/${basename}-im.icc $OUTDIR/${basename}-djpeg.icc
+						fi
+						md5sum $OUTDIR/${basename}-im.ppm $OUTDIR/${basename}-djpeg.ppm | \
+							sed "s@$OUTDIR@\$OUTDIR@g"
+						cmp $OUTDIR/${basename}-im.ppm $OUTDIR/${basename}-djpeg.ppm
+						rm $OUTDIR/${basename}-im.ppm $OUTDIR/${basename}-djpeg.ppm
+						echo
+
+					fi
+				done
+			done
+		done
+		rm $OUTDIR/${basename}-$samp.jpg
+	done
+done
+
+for precision in {2..16}; do
+	if [ $precision -le 8 ]; then
+		RGBIMG=$IMGDIR/testorig.ppm
+		GRAYIMG=$IMGDIR/testorig.pgm
+	else
+		RGBIMG=$IMGDIR/monkey16.ppm
+		GRAYIMG=$IMGDIR/monkey16.pgm
+	fi
+	prearg=
+	preargim=
+	if [ ! $precision -eq 8 ]; then
+		prearg="-pre $precision"
+		if [ "$1" = "3.0.x" ]; then
+			if [ $precision -gt 12 ]; then
+				prearg="-pre 16"
+			elif [ $precision -gt 8 ]; then
+				prearg="-pre 12"
+			else
+				prearg=
+			fi
+			preargim="-depth $precision"
+			if [ ! $precision -eq 12 -a ! $precision -eq 16 ]; then
+				if [ $precision -gt 12 ]; then
+					preargim="-depth $precision -depth 16"
+				elif [ $precision -gt 8 ]; then
+					preargim="-depth $precision -depth 12"
+				else
+					preargim="-depth $precision -depth 8"
+				fi
+				if [ $precision -gt 12 ]; then
+					runme $IMDIR/bin/magick $RGBIMG $preargim \
+						$OUTDIR/`basename $RGBIMG .ppm`-$precision.ppm
+				else
+					runme $IMDIR/bin/magick $RGBIMG -depth $precision \
+						$OUTDIR/`basename $RGBIMG .ppm`-$precision.ppm
+				fi
+				RGBIMG=$OUTDIR/`basename $RGBIMG .ppm`-$precision.ppm
+				if [ $precision -gt 12 ]; then
+					runme $IMDIR/bin/magick $GRAYIMG $preargim \
+						$OUTDIR/`basename $GRAYIMG .pgm`-$precision.pgm
+				else
+					runme $IMDIR/bin/magick $GRAYIMG -depth $precision \
+						$OUTDIR/`basename $GRAYIMG .pgm`-$precision.pgm
+				fi
+				GRAYIMG=$OUTDIR/`basename $GRAYIMG .pgm`-$precision.pgm
+				echo
+			fi
+		elif [ "$1" = "2.1.x" -o "$1" = "ijg" ]; then
+			prearg=
+			if [ $precision -gt 8 ]; then
+				runme $IMDIR/bin/magick $RGBIMG -depth $precision -depth 8 \
+					$OUTDIR/`basename $RGBIMG .ppm`-$precision.ppm
+				RGBIMG=$OUTDIR/`basename $RGBIMG .ppm`-$precision.ppm
+				runme $IMDIR/bin/magick $GRAYIMG -depth $precision -depth 8 \
+					$OUTDIR/`basename $GRAYIMG .pgm`-$precision.pgm
+				GRAYIMG=$OUTDIR/`basename $GRAYIMG .pgm`-$precision.pgm
+				echo
+			else
+				preargim="-depth 8"
+				runme $IMDIR/bin/magick $RGBIMG -depth $precision \
+					$OUTDIR/`basename $RGBIMG .ppm`-$precision.ppm
+				RGBIMG=$OUTDIR/`basename $RGBIMG .ppm`-$precision.ppm
+				runme $IMDIR/bin/magick $GRAYIMG -depth $precision \
+					$OUTDIR/`basename $GRAYIMG .pgm`-$precision.pgm
+				GRAYIMG=$OUTDIR/`basename $GRAYIMG .pgm`-$precision.pgm
+				echo
+			fi
+		fi
+	fi
+	losslessarg="-l 1"
+	if [ "$1" = "2.1.x" ]; then
+		losslessarg="-q 100 -sa 1x1 -rgb"
+	fi
+
+	basename=`basename $RGBIMG .ppm`
+	runme $JPEGDIR/bin/cjpeg $prearg $losslessarg \
+		-outf $OUTDIR/${basename}-rgb.jpg $RGBIMG
+	echo
+
+	runme $IMDIR/bin/magick $OUTDIR/${basename}-rgb.jpg $preargim \
+		$OUTDIR/${basename}-im.ppm
+	runme $JPEGDIR/bin/djpeg -outf $OUTDIR/${basename}-djpeg.ppm \
+		$OUTDIR/${basename}-rgb.jpg
+	md5sum $OUTDIR/${basename}-im.ppm $OUTDIR/${basename}-djpeg.ppm | \
+		sed "s@$OUTDIR@\$OUTDIR@g"
+	cmp $OUTDIR/${basename}-im.ppm $OUTDIR/${basename}-djpeg.ppm
+	rm $OUTDIR/${basename}-im.ppm $OUTDIR/${basename}-djpeg.ppm
+	rm $OUTDIR/${basename}-rgb.jpg
+	echo
+
+	if [ "$1" = "2.1.x" ]; then
+		losslessarg="-q 100 -sa 1x1"
+	fi
+
+	basename=`basename $GRAYIMG .pgm`
+	runme $JPEGDIR/bin/cjpeg $prearg $losslessarg \
+		-outf $OUTDIR/${basename}-gray.jpg $GRAYIMG
+	echo
+
+	runme $IMDIR/bin/magick $OUTDIR/${basename}-gray.jpg $preargim \
+		$OUTDIR/${basename}-im.pgm
+	runme $JPEGDIR/bin/djpeg -outf $OUTDIR/${basename}-djpeg.pgm \
+		$OUTDIR/${basename}-gray.jpg
+	md5sum $OUTDIR/${basename}-im.pgm $OUTDIR/${basename}-djpeg.pgm | \
+		sed "s@$OUTDIR@\$OUTDIR@g"
+	cmp $OUTDIR/${basename}-im.pgm $OUTDIR/${basename}-djpeg.pgm
+	rm $OUTDIR/${basename}-im.pgm $OUTDIR/${basename}-djpeg.pgm
+	rm $OUTDIR/${basename}-gray.jpg
+	echo
+
+	rm -f $OUTDIR/*.ppm $OUTDIR/*.pgm
+done
+
+echo "GREAT SUCCESS!"
