@@ -91,6 +91,8 @@ for precision in 8 12; do
 				$OUTDIR/`basename $GRAYIMG .pgm`-$precision.pgm
 			GRAYIMG=$OUTDIR/`basename $GRAYIMG .pgm`-$precision.pgm
 			echo
+		else
+			preargim="$preargim -define jpeg:high-bit-depth=1"
 		fi
 	fi
 
@@ -217,6 +219,9 @@ for precision in {2..16}; do
 	if [ ! $precision -eq 8 ]; then
 		prearg="-pre $precision"
 		preargim="-depth $precision"
+		if [ "$1" = "3.1.x" -o "$1" = "3.0.x" ]; then
+			preargim="$preargim -define jpeg:high-bit-depth=1"
+		fi
 		if [ "$1" = "3.0.x" ]; then
 			if [ $precision -gt 12 ]; then
 				prearg="-pre 16"
